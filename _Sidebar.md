@@ -1,3 +1,2 @@
-Programmierprojekt im Sommersemester 2017
-an der Fachhochschule
-Würzburg-Schweinfurt
+Programmierprojekt im Sommersemester 2017 <br />
+an der Fachhochschule <br /> Würzburg-Schweinfurt
