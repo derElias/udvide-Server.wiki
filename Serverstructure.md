@@ -1,9 +1,7 @@
-The Udvide Webserver contains a MySQL database 
-
 The Udvide Webserver is based on a lampp bundle which means that it contains a combination of open source components: <br /> 
 1. Linux as operating system
 2. MySQL a relational database management system 
-3. PHP as programming and scripting language 
+3. PHP as programming and scripting language for the communication between client and server
 4. Apache2 a HTTP webserver
 
 
