@@ -8,4 +8,4 @@ The Udvide Webserver is based on a lampp bundle which means that it contains a c
 The Udvide Webinterface ist provided by the apache webserver.
 
 
-
+![server structure](https://github.com/derElias/udvide-Server/blob/master/ServerStructure.png)
