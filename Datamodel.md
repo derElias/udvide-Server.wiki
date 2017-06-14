@@ -1,1 +1,5 @@
 ![](https://github.com/derElias/udvide-Server/blob/master/ERM.png)
+
+
+
+for the conrete implementation please have a look at the [source code](https://github.com/derElias/udvide-Server/blob/master/MySQLDBDDL.sql)
