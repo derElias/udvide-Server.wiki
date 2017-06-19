@@ -1,5 +1,5 @@
 The Udvide Database contains five objects:
-1. A **Map** represents a floor in a building. Every map can contain a set of targets. <br />
+1. A **map** represents a floor in a building. Every map can contain a set of targets. <br />
 * **name**: Each Map entity is able to store an image which shows the positions of every marker on the floor.
 * **image**: It is identified by it's unique name.
 2. A **target** describes one specific object which is identified by a marker. <br />
