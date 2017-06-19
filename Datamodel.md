@@ -1,5 +1,6 @@
 The Udvide Database contains five entities:
-1. A Map represents a floor in a building. It contains a set of targets.
+1. A **Map **represents a floor in a building. It contains a set of targets. <br />
+Each Map entity is able to store a image which shows the positions of every marker on the floor.
 2. A target describes one specific object which is identified by a marker.
 3. A target can be edited by an user.
 4. An user acts as an editor when he edits a target.
