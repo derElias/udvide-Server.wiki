@@ -10,6 +10,8 @@ The Udvide Database contains five objects:
 * A target entity can include a content of text. 
 * The exact postion on which a target is placed on the map is specified by the abscissa
 * and the ordinate coordinate
+* the name of the map on which a target appears is also linked to it's representation in the database.
+* Every target entity stores an image of the marker which flags the target.
 3. A target can be edited by an **user**.
 4. An user acts as an **editor** when he works on a target.
 5. Every change on a target by an user is recorded in a **transaction Log**.
