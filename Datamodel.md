@@ -1,3 +1,5 @@
+![](https://github.com/derElias/udvide-Server/blob/master/ERM2.png)
+
 The Udvide Database contains five objects:
 1. A **map** represents a floor in a building. Every map can contain a set of targets. <br />
 * **name**: Each Map entity is able to store an image which shows the positions of every marker on the floor.
@@ -8,15 +10,23 @@ The Udvide Database contains five objects:
 * **vw_id**: Besides it's surrogate key for the intern identification, it contains another identification number which is used by the vuforia webservice to decide which marker was scanned. 
 * **t_owner**: Every target is owned by an user who can be in possession of different targets.
 * **content**: A target entity can include HTML-content to inform about it. 
-* **xPos**: The exact postion on which a target is placed on the map is specified by the abscissa
-* **yPos**: and the ordinate coordinate
+* **xPos**: The exact postion on which a target is placed on the map is specified by the abscissa ...
+* **yPos**: ... and the ordinate coordinate
 * **map**: the name of the map on which a target appears is also linked to it's representation in the database.
 * **markerImageJPG**: Every target entity stores an image of the marker which flags the target.
-3. A target can be edited by an **user**.
+3. A target can be edited by **users** who is able to manipulate many target dependent on his authorization level in matter of his relationship to this specific target.
+* **username**: Every user is identified by his unique name. The Udvide webserver interface does not accept dublicated usernames in the act of registration but add an ascending number to a doublet of an existing username. In this way we ensure that every username is one-of-a-kind.
+* **deleted**: an target owner is not deleted form the database until an administrator confirms his deregistration.
+* **passHash**: an user's passwort is never stored in plaintext but as a MD5 Hashvalue.
+* **role**: an user can act in different roles depending on his authorization level. 
+
+
+1. Gebäudeverantwortlicher
+2. Objektbesitzer
+3. Appnutzer
+
+
 4. An user acts as an **editor** when he works on a target.
 5. Every change on a target by an user is recorded in a **transaction Log**.
-
-
-![](https://github.com/derElias/udvide-Server/blob/master/ERM2.png)
 
 for a view of the concrete implementation please have a look at the [source code](https://github.com/derElias/udvide-Server/blob/master/MySQLDBDDL.sql)
