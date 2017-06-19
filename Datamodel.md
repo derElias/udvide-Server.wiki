@@ -20,7 +20,7 @@ The Udvide Database contains five objects:
 * **username**: Every user is identified by his unique name. The Udvide webserver interface does not accept dublicated usernames in the act of registration but add an ascending number to a doublet of an existing username. In this way we ensure that every username is one-of-a-kind.
 * **deleted**: an target owner is not deleted form the database until an administrator confirms his deregistration.
 * **passHash**: an user's passwort is never stored in plaintext but as a MD5 Hashvalue.
-* **role**: an user can act in different roles depending on his authorization level. An user can assume the following roles: ``accountant for the building, who manages all targets of all floors (maps) in the building he is in charge for and appoint their owners. 
+* **role**: an user can act in different roles depending on his authorization level. An user can assume the following roles: # accountant for the building, who manages all targets of all floors (maps) in the building he is in charge for and appoint their owners. 
 
 
 1. Gebäudeverantwortlicher
