@@ -3,15 +3,15 @@ The Udvide Database contains five objects:
 * **name**: Each Map entity is able to store an image which shows the positions of every marker on the floor.
 * **image**: It is identified by it's unique name.
 2. A **target** describes one specific object which is identified by a marker. <br />
-* It is identified by a surrogate key. 
-* The field deleted marks, wheter the information of the belonging maker should be visible in the mobile app. Obsolete targets are not deleted automatically, when they are marked to delete by the owner but have to be deleted explicitly by the administrator who is in charge of taking care of the building.
-* Besides it's surrogate key for the intern identification, it contains another identification number which is used by the vuforia webservice to decide which marker was scanned. 
-* Every target is owned by an user who can be in possession of different targets.
-* A target entity can include a content of text. 
-* The exact postion on which a target is placed on the map is specified by the abscissa
-* and the ordinate coordinate
-* the name of the map on which a target appears is also linked to it's representation in the database.
-* Every target entity stores an image of the marker which flags the target.
+* **t_id**: It is identified by a surrogate key. 
+* **deleted**: The field deleted marks, wheter the information of the belonging maker should be visible in the mobile app. Obsolete targets are not deleted automatically, when they are marked to delete by the owner but have to be deleted explicitly by the administrator who is in charge of taking care of the building.
+* **vw_id**: Besides it's surrogate key for the intern identification, it contains another identification number which is used by the vuforia webservice to decide which marker was scanned. 
+* **t_owner**: Every target is owned by an user who can be in possession of different targets.
+* **content**: A target entity can include HTML-content to inform about it. 
+* **xPos**: The exact postion on which a target is placed on the map is specified by the abscissa
+* **yPos**: and the ordinate coordinate
+* **map**: the name of the map on which a target appears is also linked to it's representation in the database.
+* **markerImageJPG**: Every target entity stores an image of the marker which flags the target.
 3. A target can be edited by an **user**.
 4. An user acts as an **editor** when he works on a target.
 5. Every change on a target by an user is recorded in a **transaction Log**.
