@@ -1,7 +1,7 @@
 The Udvide Database contains five objects:
 1. A **Map** represents a floor in a building. Every map can contain a set of targets. <br />
-* Each Map entity is able to store an image which shows the positions of every marker on the floor.
-* It is identified by it's unique name.
+* **name**: Each Map entity is able to store an image which shows the positions of every marker on the floor.
+* **image**: It is identified by it's unique name.
 2. A **target** describes one specific object which is identified by a marker. <br />
 * It is identified by a surrogate key. 
 * The field deleted marks, wheter the information of the belonging maker should be visible in the mobile app. Obsolete targets are not deleted automatically, when they are marked to delete by the owner but have to be deleted explicitly by the administrator who is in charge of taking care of the building.
