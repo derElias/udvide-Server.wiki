@@ -22,15 +22,15 @@ The Udvide Database contains five objects:
 * **passHash**: an user's passwort is never stored in plaintext but as a MD5 Hashvalue.
 * **role**: an user can act in different roles depending on his authorization level. An user can assume the following roles: <br />
 a) accountant for the building, who manages all targets of all floors (maps) in the building he is in charge for and appoint their owners. 
-
-
-1. Gebäudeverantwortlicher
-2. Objektbesitzer
-3. Appnutzer
-
-
+b) object (target) owner, who ist able to create or upload a marker and add information content for the specific object he is responsible for. 
+c) end user, who utilizes the mobile application and is able to scan object markers and have a look on the corresponding information content. 
+* **targetCreateLimit**: The number of targets a user can create is capped to avoid an overflow of target in a specific map.
 4. An user acts as an **editor** when he works on a target.
+An user is able to manipulate many targets depending on his authorization level and every target can be created or changed by many users. 
 5. Every change on a target by an user is recorded in a **transaction Log**.
+* **tr_id**: A transaction log has a surrogate key to be identified.
+* **t_id**: the identification number of the concernd target ist safed in the log.
+* **username**: the unique name of the user, who is responsible for the modification is stored to give the administrator the opportunity to consulate him.
 
 # Implementation
 for a view of the concrete implementation please have a look at the [source code](https://github.com/derElias/udvide-Server/blob/master/MySQLDBDDL.sql)
