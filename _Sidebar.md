@@ -1,2 +1,3 @@
-Programmierprojekt im Sommersemester 2017 <br />
-an der Fachhochschule <br /> Würzburg-Schweinfurt
+Programming Project <br />
+at University of Applied Sciences <br />
+Würzburg-Schweinfurt
