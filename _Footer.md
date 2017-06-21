@@ -1,1 +1,1 @@
-Udvide - Das mobile Augmented Reality Objektinformationssystem
+Udvide - The mobile Augmented Reality Object Informationsystem
