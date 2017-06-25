@@ -14,3 +14,7 @@ Udvide is a object information system which represents a modern augmented realit
 The scope of application ranges from services in public institutions, office buildings, museums to exhibition. 
 
 # Table of Contents
+1. [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
+2. [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel) <br />
+2.1. [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model) <br /> 2.2. [Entity Description](https://github.com/derElias/udvide-Server/wiki/Datamodel#entities)
+ 
