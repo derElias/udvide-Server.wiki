@@ -35,7 +35,7 @@ An user is able to manipulate many targets depending on his authorization level 
 * **username**: the unique user who is manipulating a specific target.
 * **t_id**: the unique target identification number of the target which is edited.
 
-Both attributes are necessary to identify an editor correct. 
+Both keys are necessary to identify an editor correct. 
 ## Transaction Log
 ### Every change on a target by an user is recorded in a _transaction Log_.
 * **tr_id**: A transaction log has a surrogate key to be identified.
