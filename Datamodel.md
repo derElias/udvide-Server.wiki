@@ -34,7 +34,7 @@ c) end user, who utilizes the mobile application and is able to scan object mark
 An user is able to manipulate many targets depending on his authorization level and every target can be created or changed by many users. 
 * **username**: the unique user who is manipulating a specific target.
 * **t_id**: the unique target identification number of the target which is edited.
- <br />
+
 Both attributes are necessary to identify an editor correct. 
 ## Transaction Log
 ### Every change on a target by an user is recorded in a _transaction Log_.
