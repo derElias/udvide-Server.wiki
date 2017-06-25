@@ -2,8 +2,8 @@
 
 ![Entity Relationship Model](https://github.com/derElias/udvide-Server/blob/master/ERM2.png)
 
-# Entities
-The Udvide Database contains five objects:
+# Tables
+The Udvide Database contains five tables:
 ## A _map_ represents a floor in a building. Every map can contain a set of targets. <br />
 * **name**: Each Map entity is able to store an image which shows the positions of every marker on the floor.
 * **image**: It is identified by it's unique name.
