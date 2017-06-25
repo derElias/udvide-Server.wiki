@@ -29,7 +29,7 @@ a) accountant for the building, who manages all targets of all floors (maps) in 
 b) object (target) owner, who ist able to create or upload a marker and add information content for the specific object he is responsible for. 
 c) end user, who utilizes the mobile application and is able to scan object markers and have a look on the corresponding information content. 
 * **targetCreateLimit**: The number of targets a user can create is capped to avoid an overflow of target in a specific map.
-## editors
+## Editors
 ### An user acts as an _editor_ when he works on a target.
 An user is able to manipulate many targets depending on his authorization level and every target can be created or changed by many users. 
 ## Transaction Log
