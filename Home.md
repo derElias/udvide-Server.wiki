@@ -16,7 +16,6 @@ The scope of application ranges from services in public institutions, office bui
 # Table of Contents
 1. [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
 2. [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel) <br />
-2.1. [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model) <br /> 2.2. [Description of Tables](  )
-    * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
-    * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables))
+2.1. [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model) <br /> 2.2. [Description of Tables](  * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
+    * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
  
