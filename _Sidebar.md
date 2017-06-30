@@ -3,7 +3,7 @@ at University of Applied Sciences <br />
 Würzburg-Schweinfurt
 
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
-* Database
+* [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
     * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
     * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
