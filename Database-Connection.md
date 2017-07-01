@@ -20,8 +20,8 @@ tbd
 
 |Parameters||
 |---|---|
-|targetName|string: the name of the Target you want to delete|
+|tbd|tbd|
 
 |Returns||
 |---|---|
-|bool|return true if a Target with targetName as its name exists in the current version of the history, else return false|
+|tbd|tbd|
