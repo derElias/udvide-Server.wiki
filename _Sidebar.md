@@ -8,5 +8,5 @@ Würzburg-Schweinfurt
     * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
     * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
 * Backend
-  * [Database Connection](https://github.com/derElias/udvide-Server/blob/master/access_DB.php)
+  * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
 * Frontend
