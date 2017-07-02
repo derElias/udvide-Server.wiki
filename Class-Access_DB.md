@@ -7,7 +7,7 @@ tbd
 |public static methods||
 |---|---|
 |[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|tbd|
-|[### prepareStatement(string $preparesql)](#prepareStatement)|tbd|
+|[prepareStatement(string $preparesql)](#prepareStatement)|tbd|
 
 # Public Static Methods
 
