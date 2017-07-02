@@ -6,7 +6,7 @@ tbd
 |---|---|
 |[fromDB(string $name = '')](#fromdb)|tbd|
 |[fromArray(array $array = null)](#fromarray)|tbd|
-||tbd|
+|[fromJSON(string $json = '')](fromjson)|tbd|
 ||tbd|
 
 
@@ -36,3 +36,14 @@ tbd
 |---|---|
 |tbd|tbd|
 
+### fromjson
+`fromJSON(string $json = '')`
+tbd
+
+|Parameters||
+|---|---|
+|tbd|tbd|
+
+|Returns||
+|---|---|
+|tbd|tbd|
