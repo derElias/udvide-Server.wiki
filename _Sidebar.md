@@ -9,4 +9,5 @@ Würzburg-Schweinfurt
     * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
 * Backend
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
+    * [Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
 * Frontend
