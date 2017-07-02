@@ -5,7 +5,7 @@ tbd
 |public static methods||
 |---|---|
 |[fromDB(string $name = '')](#fromdb)|tbd|
-||tbd|
+|[fromArray(array $array = null)](# fromarray)|tbd|
 ||tbd|
 ||tbd|
 
@@ -23,3 +23,7 @@ tbd
 |Returns||
 |---|---|
 |tbd|tbd|
+
+### fromarray
+`fromArray(array $array = null)`
+tbd
