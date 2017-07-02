@@ -7,7 +7,9 @@ tbd
 |[fromDB(string $name = '')](#fromdb)|tbd|
 |[fromArray(array $array = null)](#fromarray)|tbd|
 |[fromJSON(string $json = '')](#fromjson)|tbd|
-||tbd|
+|[read()](#read)|tbd|
+|[update(string $subject = null)](#update)|tbd|
+|[setName(string $name)](#setname)|tbd|
 
 
 # Public Static Methods
@@ -45,5 +47,22 @@ tbd
 |tbd|tbd|
 
 |Returns||
+|---|---|
+|tbd|tbd|
+
+### read
+`read()`
+
+### update
+`update`
+
+|Parameters||
+|---|---|
+|tbd|tbd|
+
+### setname
+`setName(string $name)`
+
+|Parameters||
 |---|---|
 |tbd|tbd|
