@@ -6,7 +6,7 @@ tbd
 |---|---|
 |[fromDB(string $name = '')](#fromdb)|tbd|
 |[fromArray(array $array = null)](#fromarray)|tbd|
-|[fromJSON(string $json = '')](fromjson)|tbd|
+|[fromJSON(string $json = '')](#fromjson)|tbd|
 ||tbd|
 
 
