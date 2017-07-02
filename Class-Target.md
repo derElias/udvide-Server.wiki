@@ -34,6 +34,15 @@ tbd
 |[__set(string $name, $value)](#set)|tbd|
 |[__get(string $name)](#get)|tbd|
 |[setXPos(int $xPos = null)](#setxpos)|tbd|
+|[setYPos(int $yPos = null)](#setypos)|tbd|
+|[setMap(string $map = null)](#setMap)|tbd|
+|[setImage($image = null)](#setimage)|tbd|
+|[setName(string $name = null)](#setname)|tbd|
+|[setActive(bool $active = null)](#setactive)|tbd|
+|[getOwner()](#getowner)|tbd|
+|[getContent()](#getcontent)|tbd|
+|[getXPos()](#getxpos)|tbd|
+|[getYPos()](#getypos)|tbd|
 
 
 # Private Fields
@@ -185,4 +194,97 @@ tbd
 |Return Value||
 |---|---|
 |tbd|tbd|
+
+### setYPos
+`setYPos(int $yPos = null)`
+tbd
+
+|Parameters||
+|---|---|
+|tbd|tbd|
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### setMap
+`setMap(string $map = null)`
+tbd 
+
+|Parameters||
+|---|---|
+|tbd|tbd|
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### setImage
+`setImage($image = null)`
+tbd
+
+|Parameters||
+|---|---|
+|tbd|tbd|
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### setName
+'setName(string $name = null)'
+tbd
+
+|Parameters||
+|---|---|
+|tbd|tbd|
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### setActive
+`setActive(bool $active = null)`
+tbd
+
+|Parameters||
+|---|---|
+|tbd|tbd|
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getOwner
+`getOwner()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getContent
+`getContent()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getXPos
+`getXPos()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getYPos
+`getYPos()`
+tbd
+
+
+
+
+
 
