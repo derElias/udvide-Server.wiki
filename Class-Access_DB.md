@@ -9,6 +9,7 @@ tbd
 |[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|tbd|
 |[prepareStatement(string $preparesql)](#preparestatement)|tbd|
 |[executeFetchStatement($executesql = null)](#executefetchstatement)|tbd|
+|[prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)]|tbd|
 
 
 # Public Static Methods
@@ -49,5 +50,14 @@ tbd
 |---|---|
 |tbd|tbd|
 
+### prepareExecuteStatementGetAffected
+`prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)`
+tbd
 
+|Parameters||
+|---|---|
+|tbd|tbd|
 
+|Returns||
+|---|---|
+|tbd|tbd|
