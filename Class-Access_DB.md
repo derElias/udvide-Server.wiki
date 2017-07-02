@@ -9,7 +9,7 @@ tbd
 |[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|tbd|
 |[prepareStatement(string $preparesql)](#preparestatement)|tbd|
 |[executeFetchStatement($executesql = null)](#executefetchstatement)|tbd|
-|[prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)]|tbd|
+|[prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)](#prepareexecutestatementgetaffected)|tbd|
 
 
 # Public Static Methods
