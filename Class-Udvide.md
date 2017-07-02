@@ -50,6 +50,8 @@ tbd
 |---|---|
 |tbd|tbd|
 
+# Public Methods
+
 ### read
 `read()`
 
