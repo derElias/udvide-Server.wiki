@@ -43,6 +43,15 @@ tbd
 |[getContent()](#getcontent)|tbd|
 |[getXPos()](#getxpos)|tbd|
 |[getYPos()](#getypos)|tbd|
+|[getMap()](#getmap)|tbd|
+|[getImage()](#getimage)|tbd|
+|[getImageAsRawJpg()](#getimageasrawjpg)|tbd|
+|[getImageAsBase64Jpg()](#getimageasbase64jpg)|tbd|
+|[getImageAsDataUrlJpg()](#getimageasdataurljpg)|tbd|
+|[getHeight()](#getheight)|tbd|
+|[getWidth()](#getwidth)|tbd|
+|[getName()](#getname)|tbd|
+|[isActive()](#isactive)|tbd|
 
 
 # Private Fields
@@ -283,8 +292,78 @@ tbd
 `getYPos()`
 tbd
 
+|Return Value||
+|---|---|
+|tbd|tbd|
 
+### getMap
+`getMap()`
+tbd
 
+|Return Value||
+|---|---|
+|tbd|tbd|
 
+### getImage
+`getImage()`
+tbd
 
+|Return Value||
+|---|---|
+|tbd|tbd|
 
+### getImageAsRawJpg
+`getImageAsRawJpg()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getImageAsBase64Jpg
+`getImageAsBase64Jpg()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getImageAsDataUrlJpg
+`getImageAsDataUrlJpg()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getHeight
+`getHeight()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getWidth
+`getWidth()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### getName
+`getName()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
+
+### isActive
+`isActive()`
+tbd
+
+|Return Value||
+|---|---|
+|tbd|tbd|
