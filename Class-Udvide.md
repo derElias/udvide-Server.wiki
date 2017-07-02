@@ -2,7 +2,7 @@
 `Udvide`  
 tbd
 
-|public static methods||
+|public methods||
 |---|---|
 |[fromDB(string $name = '')](#fromdb)|tbd|
 |[fromArray(array $array = null)](#fromarray)|tbd|
