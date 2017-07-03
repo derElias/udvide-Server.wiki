@@ -7,9 +7,9 @@ tbd
 |[deleted](#deleted)|defines whether the marker is scannable or not|
 |[owner](#owner)|the user who is responsible for the object|
 |[content](#content)|the information object which is faded in|
-|[xPos](#xPos)|tbd|
-|[yPos](#yPos)|tbd|
-|[map](#map)|tbd|
+|[xPos](#xPos)|value of the abscissa|
+|[yPos](#yPos)|value of the Y-coordinate|
+|[map](#map)|map of the floor on which the marker is located|
 
 |Private Fields|Shared Values|
 |---|---|
