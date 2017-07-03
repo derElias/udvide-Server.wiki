@@ -1,8 +1,8 @@
 To beeing part of the Udvide development a programmer should have previous knowledge in the following technologies:
 
-1. PHP
+1. PHP <br />
 PHP: Hypertext Preprocessor
-2. JavaScript
-3. HTML
-4. CSS
-5. SQL
+2. JavaScript <br />
+3. HTML <br />
+4. CSS <br />
+5. SQL <br />
