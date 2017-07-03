@@ -4,9 +4,9 @@ tbd
 
 |Private Fields|SQL Values|
 |---|---|
-|[deleted](#deleted)|tbd|
-|[owner](#owner)|tbd|
-|[content](#content)|tbd|
+|[deleted](#deleted)|defines whether the marker is scannable or not|
+|[owner](#owner)|the user who is responsible for the object|
+|[content](#content)|the information object which is faded in|
 |[xPos](#xPos)|tbd|
 |[yPos](#yPos)|tbd|
 |[map](#map)|tbd|
