@@ -1,6 +1,6 @@
 # Summary
 `target`  
-tbd
+A target object is the internal representation of the marker which is used to identify a specific object in the real world. 
 
 |Private Fields|SQL Values|
 |---|---|
@@ -13,9 +13,9 @@ tbd
 
 |Private Fields|Shared Values|
 |---|---|
-|[vw_id](#vw_id)|tbd|
-|[image](#image)|tbd|
-|[name](#name)|tbd|
+|[vw_id](#vw_id)|identification number which is used by vuforia webservice|
+|[image](#image)|an image of the marker|
+|[name](#name)|the title of the object|
 
 |Private Fields|Vuforia Webservice|
 |---|---|
@@ -26,7 +26,7 @@ tbd
 |[__construct()](#construct)|Constructor|
 |[read()](#read)|tbd|
 |[readAll()](#readall)|tbd|
-|[create()](#create)|tbd|
+|[create()](#create)|creates a new target|
 |[update(string $subject = null)](#update)|tbd|
 |[pdbupdate($subject)](#pdbupdate)|tbd|
 |[pvfupdateobject()](#pvfupdateobject)|tbd|
