@@ -15,4 +15,5 @@ Würzburg-Schweinfurt
     * [udvide](https://github.com/derElias/udvide-Server/wiki/Class-Udvide)
     * [map](https://github.com/derElias/udvide-Server/wiki/Class-Map)
     * [target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
+  * [Connection to Vuforia Webservice](https://github.com/derElias/udvide-Server/wiki/Class-access_vfc)
 * Frontend
