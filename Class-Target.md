@@ -30,28 +30,28 @@ A target object is the internal representation of the marker which is used to id
 |[update(string $subject = null)](#update)|tbd|
 |[pdbupdate($subject)](#pdbupdate)|tbd|
 |[pvfupdateobject()](#pvfupdateobject)|tbd|
-|[delete()](#delete)|tbd|
-|[__set(string $name, $value)](#set)|tbd|
-|[__get(string $name)](#get)|tbd|
-|[setXPos(int $xPos = null)](#setxpos)|tbd|
-|[setYPos(int $yPos = null)](#setypos)|tbd|
-|[setMap(string $map = null)](#setMap)|tbd|
-|[setImage($image = null)](#setimage)|tbd|
-|[setName(string $name = null)](#setname)|tbd|
+|[delete()](#delete)|don't show this marker anymore|
+|[__set(string $name, $value)](#set)|setter for a given field|
+|[__get(string $name)](#get)|getter for a given field|
+|[setXPos(int $xPos = null)](#setxpos)|setter for X-coordinate|
+|[setYPos(int $yPos = null)](#setypos)|setter for Y-coordinate|
+|[setMap(string $map = null)](#setMap)|setter for map field|
+|[setImage($image = null)](#setimage)|setter for image field|
+|[setName(string $name = null)](#setname)|setter for name field|
 |[setActive(bool $active = null)](#setactive)|tbd|
-|[getOwner()](#getowner)|tbd|
-|[getContent()](#getcontent)|tbd|
-|[getXPos()](#getxpos)|tbd|
-|[getYPos()](#getypos)|tbd|
-|[getMap()](#getmap)|tbd|
-|[getImage()](#getimage)|tbd|
-|[getImageAsRawJpg()](#getimageasrawjpg)|tbd|
-|[getImageAsBase64Jpg()](#getimageasbase64jpg)|tbd|
+|[getOwner()](#getowner)|getter for owner field|
+|[getContent()](#getcontent)|getter for content field|
+|[getXPos()](#getxpos)|getter for X-coordinate|
+|[getYPos()](#getypos)|getter for Y-coordinate|
+|[getMap()](#getmap)|getter for map field|
+|[getImage()](#getimage)|getter for image field|
+|[getImageAsRawJpg()](#getimageasrawjpg)|getter for image field with a return value as raw file|
+|[getImageAsBase64Jpg()](#getimageasbase64jpg)|getter for image field with a return value as a 64base coded JPG file|
 |[getImageAsDataUrlJpg()](#getimageasdataurljpg)|tbd|
-|[getHeight()](#getheight)|tbd|
-|[getWidth()](#getwidth)|tbd|
-|[getName()](#getname)|tbd|
-|[isActive()](#isactive)|tbd|
+|[getHeight()](#getheight)|getter for height field|
+|[getWidth()](#getwidth)|getter for width field|
+|[getName()](#getname)|getter for name|
+|[isActive()](#isactive)|getter for active field|
 
 
 # Private Fields
