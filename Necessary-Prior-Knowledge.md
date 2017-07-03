@@ -1,4 +1,4 @@
-To beeing part of the Udvide development a programmer should have a intermediate level in the following technologies:
+To beeing part of the Udvide development a programmer should have previous knowledge in the following technologies:
 
 1. PHP
 PHP: Hypertext Preprocessor
