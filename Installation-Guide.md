@@ -21,7 +21,7 @@ Open browser and point it on
 Apache2 Indexpage should be shown in your browser window.
 
 6. Change Directory to Apache2 Webapplication Folder
-`cd /var/www/html´
+`cd /var/www/html`
 
 7. clone Udivde Server Repository
 `git clone https://github.com/derElias/udvide-Server.git` 
