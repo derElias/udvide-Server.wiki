@@ -20,15 +20,16 @@ The Udvide Database contains five tables:
 * **map**: the name of the map on which a target appears is also listed.
 * **markerImageJPG**: Every target entity stores an image of the marker which flags the object.
 ## Users
-### A target can be edited by _users_ who is able to manipulate many target dependent on his authorization level in matter of his relationship to this specific target.
-* **username**: Every user is identified by his unique name. The Udvide webserver interface does not accept dublicated usernames in the act of registration but add an ascending number to a doublet of an existing username. In this way we ensure that every username is one-of-a-kind.
+### A target can be edited by _users_ who are able to manipulate many targets depending on their authorization level in matter of his relationship to this specific target.
+* **username**: Every user is identified by his unique name. The Udvide webserver interface does not accept dublicated usernames in the act of registration but add an ascending number to a doublet of an existing username. In this way it's sure that every username is one-of-a-kind.
 * **deleted**: an target owner is not deleted form the database until an administrator confirms his deregistration.
-* **passHash**: an user's passwort is never stored in plaintext but as a MD5 Hashvalue.
-* **role**: an user can act in different roles depending on his authorization level. An user can assume the following roles: <br />
+* **passHash**: an user's password is never stored in plaintext but as a MD5 Hashvalue.
+* **role**: an user can act in different roles depending on his authorization level. <br />
 a) accountant for the building, who manages all targets of all floors (maps) in the building he is in charge for and appoint their owners. 
 b) object (target) owner, who ist able to create or upload a marker and add information content for the specific object he is responsible for. 
-c) end user, who utilizes the mobile application and is able to scan object markers and have a look on the corresponding information content. 
-* **targetCreateLimit**: The number of targets a user can create is capped to avoid an overflow of target in a specific map.
+c) end user, who utilizes the mobile application, which inforces him to scan object markers and have a look on the corresponding information content. 
+* **targetCreateLimit**: The number of targets a user may create is capped to avoid an overflow of targets in a specific map.
+
 ## Editors
 ### An user acts as an _editor_ when he works on a target.
 An user is able to manipulate many targets depending on his authorization level and every target can be created or changed by many users. 
