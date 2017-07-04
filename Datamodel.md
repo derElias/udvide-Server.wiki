@@ -25,9 +25,9 @@ The Udvide Database contains five tables:
 * **deleted**: an target owner is not deleted form the database until an administrator confirms his deregistration.
 * **passHash**: an user's password is never stored in plaintext but as a MD5 Hashvalue.
 * **role**: an user can act in different roles depending on his authorization level. <br />
-   * a) accountant for the building, who manages all targets of all floors (maps) in the building he is in charge for and appoint their owners.  <br />
-b) object (target) owner, who ist able to create or upload a marker and add information content for the specific object he is responsible for.  <br />
-c) end user, who utilizes the mobile application, which inforces him to scan object markers and have a look on the corresponding information content.  <br />
+   * accountant for the building, who manages all targets of all floors (maps) in the building he is in charge for and appoint their owners.  <br />
+   * object (target) owner, who ist able to create or upload a marker and add information content for the specific object he is responsible for.  <br />
+   * end user, who utilizes the mobile application, which inforces him to scan object markers and have a look on the corresponding information content.  <br />
 * **targetCreateLimit**: The number of targets a user may create is capped to avoid an overflow of targets in a specific map.
 
 ## Editors
