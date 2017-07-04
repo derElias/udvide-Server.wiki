@@ -15,17 +15,20 @@ Provide a password for the root user.
 4. Restart Apache2 <br />
 `sudo systemctl restart apache2`
 
-5. Check if Apache2 is available
-Open browser and point it on
-`http://128.0.0.1`
-Apache2 Indexpage should be shown in your browser window.
+5. Check if Apache2 is available <br />
+Open browser and point it on <br />
+`http://128.0.0.1` <br />
+Apache2 Default Page should be shown in your browser window.
 
-6. Change Directory to Apache2 Webapplication Folder
+6. Change Directory to Apache2 Webapplication Folder <br />
 `cd /var/www/html`
 
-7. clone Udivde Server Repository
-`git clone https://github.com/derElias/udvide-Server.git` 
+7. clone Udivde Server Repository <br />
+`git clone https://github.com/derElias/udvide-Server.git` <br />
+Apache2 index.php is replaced and redirects now to Udvides Starting Page
 
-
+8. Check if Udvide Starting Page is available <br />
+Point your browser on <br />
+`http://128.0.0.1`
 
 
