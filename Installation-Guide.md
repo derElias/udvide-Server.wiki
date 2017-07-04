@@ -12,23 +12,27 @@ Provide a password for the root user.
 `sudo apt-get update` <br />
 `sudo apt-get install php7.1 php7.1-mysql` <br />
 
-4. Restart Apache2 <br />
+4. Install PHP-Pear <br />
+`apt-get install php-pear`
+
+5. Install HTTP Request 2
+`pear install HTTP_Request2`
+
+6. Restart Apache2 <br />
 `sudo systemctl restart apache2`
 
-5. Check if Apache2 is available <br />
+7. Check if Apache2 is available <br />
 Open browser and point it on <br />
 `http://128.0.0.1` <br />
 Apache2 Default Page should be shown in your browser window.
 
-6. Change Directory to Apache2 Webapplication Folder <br />
+8. Change Directory to Apache2 Webapplication Folder <br />
 `cd /var/www/html`
 
-7. clone Udivde Server Repository <br />
+9. clone Udivde Server Repository <br />
 `git clone https://github.com/derElias/udvide-Server.git` <br />
 Apache2 index.php is replaced and redirects now to Udvides Starting Page
 
-8. Check if Udvide Starting Page is available <br />
+10. Check if Udvide Starting Page is available <br />
 Point your browser on <br />
 `http://128.0.0.1`
-
-
