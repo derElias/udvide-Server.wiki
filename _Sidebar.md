@@ -2,7 +2,6 @@ Programming Project <br />
 at University of Applied Sciences <br />
 Würzburg-Schweinfurt
 
-* [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
 * [Database](https://github.com/derElias/udvide-Server/wiki/Datamodel)
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
@@ -20,3 +19,4 @@ Würzburg-Schweinfurt
 * Frontend
    * Webinterface
 * [Necessary Prior Knowledge](https://github.com/derElias/udvide-Server/wiki/Necessary-Prior-Knowledge)
+* [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
