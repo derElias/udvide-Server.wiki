@@ -15,7 +15,7 @@ Provide a password for the root user.
 4. Install PHP-Pear <br />
 `apt-get install php-pear`
 
-5. Install HTTP Request 2
+5. Install HTTP Request 2 <br />
 `pear install HTTP_Request2`
 
 6. Restart Apache2 <br />
