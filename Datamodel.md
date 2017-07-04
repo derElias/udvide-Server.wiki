@@ -18,7 +18,7 @@ The Udvide Database contains five tables:
 * **xPos**: The exact postion on which a target is placed on the map is specified by the abscissa ...
 * **yPos**: ... and the ordinate coordinate
 * **map**: the name of the map on which a target appears is also listed.
-* **markerImageJPG**: Every target entity stores an image of the marker which flags the target.
+* **markerImageJPG**: Every target entity stores an image of the marker which flags the object.
 ## Users
 ### A target can be edited by _users_ who is able to manipulate many target dependent on his authorization level in matter of his relationship to this specific target.
 * **username**: Every user is identified by his unique name. The Udvide webserver interface does not accept dublicated usernames in the act of registration but add an ascending number to a doublet of an existing username. In this way we ensure that every username is one-of-a-kind.
