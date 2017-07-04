@@ -32,9 +32,9 @@ The Udvide Database contains five tables:
 
 ## Editors
 ### An user acts as an _editor_ when he works on a target.
-An user is able to manipulate many targets depending on his authorization level and every target can be created or changed by many users. 
+An user is able to manipulate many targets and every target can be created or changed by many users. 
 * **username**: the unique user who is manipulating a specific target.
-* **t_id**: the unique target identification number of the target which is edited.
+* **t_id**: the unique identification number of the target which is edited.
 
 Both keys are necessary to identify an editor correct. 
 ## Transaction Log
