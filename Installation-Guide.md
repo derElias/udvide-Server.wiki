@@ -14,3 +14,18 @@ Provide a password for the root user.
 
 4. Restart Apache2 <br />
 `sudo systemctl restart apache2`
+
+5. Check if Apache2 is available
+Open browser and point it on
+`http://128.0.0.1`
+Apache2 Indexpage should be shown in your browser window.
+
+6. Change Directory to Apache2 Webapplication Folder
+`cd /var/www/html´
+
+7. clone Udivde Server Repository
+`git clone https://github.com/derElias/udvide-Server.git` 
+
+
+
+
