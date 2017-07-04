@@ -4,7 +4,7 @@ Please note, that the only recommended operation system is [Ubuntu Server Editio
 `sudo apt-get -y install apache2`
 
 2. Install MySQL Server
-`sudo apt-get install mysql-server mysql-client`
+    sudo apt-get install mysql-server mysql-client
 Provide a password for the root user.
 
 3. Install PHP 7.0
