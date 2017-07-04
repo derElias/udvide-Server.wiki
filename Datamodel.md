@@ -17,7 +17,7 @@ The Udvide Database contains five tables:
 * **content**: A target entity can include Rich Text content to inform about it. 
 * **xPos**: The exact postion on which a target is placed on the map is specified by the abscissa ...
 * **yPos**: ... and the ordinate coordinate
-* **map**: the name of the map on which a target appears is also linked to it's representation in the database.
+* **map**: the name of the map on which a target appears is also listened.
 * **markerImageJPG**: Every target entity stores an image of the marker which flags the target.
 ## Users
 ### A target can be edited by _users_ who is able to manipulate many target dependent on his authorization level in matter of his relationship to this specific target.
