@@ -2,6 +2,7 @@ Programming Project <br />
 at University of Applied Sciences <br />
 Würzburg-Schweinfurt
 
+* Installation Guide
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
 * [Database](https://github.com/derElias/udvide-Server/wiki/Datamodel)
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
@@ -17,4 +18,5 @@ Würzburg-Schweinfurt
     * [target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
   * [Connection to Vuforia Webservice](https://github.com/derElias/udvide-Server/wiki/Class-access_vfc)
 * Frontend
+   * Webinterface
 * [Necessary Prior Knowledge](https://github.com/derElias/udvide-Server/wiki/Necessary-Prior-Knowledge)
