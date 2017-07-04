@@ -37,10 +37,11 @@ An user is able to manipulate many targets and every target can be created or ch
 * **t_id**: the unique identification number of the target which is edited.
 
 Both keys are necessary to identify an editor correct. 
+
 ## Transaction Log
 ### Every change on a target by an user is recorded in a _transaction Log_.
 * **tr_id**: A transaction log has a surrogate key to be identified.
-* **t_id**: the identification number of the concernd target ist safed in the log.
+* **t_id**: the identification number of the concerned target ist safed in the log.
 * **username**: the unique name of the user, who is responsible for the modification is stored to give the administrator the opportunity to consulate him.
 
 # Implementation
