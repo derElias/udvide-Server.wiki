@@ -12,7 +12,7 @@ The Udvide Database contains five tables:
 ### A _target_ describes one specific object which is identified by a marker. <br />
 * **t_id**: It is identified by a surrogate key. 
 * **deleted**: The field deleted marks, whether the information of the belonging maker should be visible in the mobile app. Obsolete targets are not deleted automatically, when they are marked to delete by the owner but have to be deleted explicitly by the administrator who is in charge of taking care of the building.
-* **vw_id**: Besides it's surrogate key for the intern identification, it contains another identification number which is used by the vuforia webservice to decide which marker was scanned. 
+* **vw_id**: Besides it's surrogate key for the intern identification, it contains another id which is used by vuforia webservice to decide which marker was scanned. 
 * **t_owner**: Every target is owned by an user who can be in possession of different targets.
 * **content**: A target entity can include HTML-content to inform about it. 
 * **xPos**: The exact postion on which a target is placed on the map is specified by the abscissa ...
