@@ -6,8 +6,8 @@
 The Udvide Database contains five tables:
 ## Map
 ### A _map_ represents a floor in a building. Every map can contain a set of targets. <br />
-* **name**: Each Map entity is able to store an image which shows the positions of every marker on the floor.
-* **image**: It is identified by it's unique name.
+* **name**: It is identified by it's unique name. 
+* **image**: Each Map entity is able to store an image which shows the positions of every marker on the floor.
 ## Target
 ### A _target_ describes one specific object which is identified by a marker. <br />
 * **t_id**: It is identified by a surrogate key. 
