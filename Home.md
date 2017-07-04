@@ -11,7 +11,7 @@ This repository is for webdevelopers who want to go on with the work on the Udvi
 For a documentation how this project is organized please have a look at the Udvide Organisation Wiki. A more technical documentation of the mobile udvide client you can find in the corresponding wiki.
 
 Udvide is a object information system which represents a modern augmented reality application. It is currently developed as a programming project at University of Applied Science Würzburg-Schweinfurt. Via Udvide users are able to get informations to objects in their sorrounding field using their Android smartphones. <br />
-The scope of application ranges from services in public institutions, office buildings, museums to exhibition. 
+The scope of application includes services in public institutions, office buildings, museums and exhibitions. 
 
 # Table of Contents
 1. [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
