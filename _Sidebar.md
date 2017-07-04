@@ -2,7 +2,7 @@ Programming Project <br />
 at University of Applied Sciences <br />
 Würzburg-Schweinfurt
 
-* Installation Guide
+* [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
 * [Database](https://github.com/derElias/udvide-Server/wiki/Datamodel)
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
