@@ -18,5 +18,5 @@ Würzburg-Schweinfurt
   * [Connection to Vuforia Webservice](https://github.com/derElias/udvide-Server/wiki/Class-access_vfc)
 * Frontend
    * Webinterface
-* [Necessary Prior Knowledge](https://github.com/derElias/udvide-Server/wiki/Necessary-Prior-Knowledge)
+* [Requirements for Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
 * [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
