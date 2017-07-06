@@ -19,6 +19,8 @@ Würzburg-Schweinfurt
   * Testcases
 * Frontend
    * Webinterface
+      * Content Management
+      * Communication to Backend
    * Testcases
 * [Requirements for Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
 * [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
