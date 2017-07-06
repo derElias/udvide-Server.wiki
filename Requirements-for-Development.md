@@ -6,11 +6,14 @@ PHP: Hypertext Preprocessor is used to connect the backend with the database. Wi
 ### 2. JavaScript at an intermediate level <br />
 This scripting language is used to create dynamic elements in the frontend of Udvide-Webserver. In this way the client's browser can be involved in processing input data.
 
-### 3. HTML at an intermediate level <br />
+
+
+### 3. HTML 8 at an intermediate level <br />
 Hypertext Markup Language is necessary to build static elements of the Udvide-Webinterface. 
 
 ### 4. CSS at a beginner leverl <br />
-Cascading Style Sheets are the base of the Udvide-Webinterface design.
+Cascading Style Sheets are the base of the Udvide-Webinterface design.<br />
+Developer should be able to define classes and initialize attributes. 
 
 ### 5. SQL at a beginner level <br />
 The datastructures are defined in Structured Query Language. 
