@@ -22,5 +22,6 @@ Würzburg-Schweinfurt
       * Content Management
       * Communication to Backend
    * Testcases
+* Known Bugs
 * [Requirements for Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
 * [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
