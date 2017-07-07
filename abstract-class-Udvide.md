@@ -61,7 +61,7 @@ Its basically a constructor of the static class.
 ### jsonSerialize
 implemented from Json_Serializable
 `jsonSerialize()`
-Converts Instance to Array, while converting any GD resources to DataURI JPGs
+Converts all protected and public fields of an instance to an Array, while converting any GD resources to DataURI JPGs
 
 |Returns||
 |---|---|
