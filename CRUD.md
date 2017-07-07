@@ -16,7 +16,7 @@ This file includes all functions necessary for communication about creating, upd
 |[deleteMap(i)](#deleteMap)|deletes map object form local storrage and sends delete request to backend|
 |[sendMapCRUD()](#sendMapCRUD)|passes map changes to the backend|
 |[sendUserCRUD()](#sendusercrud)|passes user changes to the backend|
-|[clickedEntry(i, subject, entrytype)| saves changes of the editor-target-relations to the local storrage|
+|[clickedEntry(i, subject, entrytype)](#clickeentry)| saves changes of the editor-target-relations to the local storrage|
 |[sendEditorUpdate()](#sendeditorupdate)| passes changes of the editor-target-relation to the backend|
 
 # Methods
