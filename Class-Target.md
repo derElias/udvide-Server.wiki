@@ -1,3 +1,5 @@
+[go back to: Udvide](https://github.com/derElias/udvide-Server/wiki/abstract-class-Udvide)
+
 # Summary
 A target object is the internal representation of the target which is used to identify a specific object in the real world. 
 
@@ -55,3 +57,5 @@ A target object is the internal representation of the target which is used to id
 ### vwGenerated
 
 These Values are included in Reads, but not used yet
+
+[<div align="right">go on to: Map](https://github.com/derElias/udvide-Server/wiki/Class-Map)
