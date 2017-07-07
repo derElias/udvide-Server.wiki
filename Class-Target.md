@@ -11,7 +11,7 @@ A target object is the internal representation of the marker which is used to id
 |[map](#map)|map of the floor on which the marker is located|
 
 |Private Fields|Shared Values|
-|---|
+|---|---|
 |[vw_id](#vw_id)|identification number which is used by vuforia webservice|
 |[image](#image)|an image of the marker|
 |[name](#name)|the title of the object|
