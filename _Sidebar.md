@@ -9,7 +9,7 @@ Würzburg-Schweinfurt
          * JavaScript
             * [main](https://github.com/derElias/udvide-Server/wiki/main)
             * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
-            * loadContent
+            * [loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
             * storage
    * Testcases
 * Backend
