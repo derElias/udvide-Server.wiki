@@ -2,8 +2,8 @@
 `access_DB`  
 tbd
 
-|public static methods||
-|---|---|
+|public static methods|
+|---|
 |[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|
 |[prepareStatement(string $preparesql)](#preparestatement)|
 |[executeFetchStatement($executesql = null)](#executefetchstatement)|
