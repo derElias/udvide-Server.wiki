@@ -1,6 +1,6 @@
 # Summary
 `access_DB`  
-tbd
+This class offers fallback mechanisms for classes managing an open connection to a sql database
 
 |public static methods|
 |---|
