@@ -101,3 +101,27 @@ When logged out or when the page is reloaded and the user logged in again, the c
 **Expected Result:**   
 The updatewindow closes and the new target is displayed at the top of the list of targets.   
 When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the   top of the list.  
+
+**Test:** creating a new target as a editor  
+**Steps:**   
+1.) login as a editor  
+2.) click on the plus symbol over the list of targets  
+3.) click on der button with the markersymbol to generate a marker  
+4.) click on the recktangle under the marker to select a map
+5.) fill out the rest of the input fields
+6.) click on the save button  
+**Expected Result:**   
+The updatewindow closes and the new target is displayed at the top of the list of targets.  
+When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the top of the list.  
+  
+**Test:** updating a target as a editor  
+**Steps:**   
+1.) login as a editor  
+2.) click on the update symbol of one of the targets in the list   
+3.) click on der button with the markersymbol to generate a marker    
+4.) click on the rectangle under the marker to select a map   
+5.) fill out the rest of the input fields   
+6.) click on the save button   
+**Expected Result:**   
+The updatewindow closes and the new target is displayed at the top of the list of targets.   
+When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the   top of the list.  
