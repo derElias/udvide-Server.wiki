@@ -110,4 +110,13 @@ creates user object form the user input in the update window. In the case the ve
 ### sendMapCRUD
 `sendMapCRUD()`
 
-creates map object form the user input in the map update window. In the case the verb is `update`, the corresponding element is deleted form `mapList`. Afterwards the request is passed by calling `sendAjax`. 
+creates map object form the user input in the map update window. In the case the verb is `update`, the corresponding element is deleted form `mapList`. Afterwards the request is passed by calling `sendAjax`.  
+   
+### clickedEntry  
+`clickedEntry(i, subject, entrytype)` 
+|Parameters||
+|i|index of corresponding element in the corresponding array `userList` or `targetList | 
+|subject|name of the element used for reference|
+|entrytype|type of the element "user" or "target"|
+
+decides which functions to call [sendEditorUpdate()](#sendeditorupdate), [toggleAssingment(subject)](https://github.com/derElias/udvide-Server/wiki/storage#toggleassingmentsubject), [toggleMarkEntry(i), markEntries(i), unmarkEverything()](https://github.com/derElias/udvide-Server/wiki/frontend#togglemarkentryi)
