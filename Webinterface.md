@@ -3,3 +3,9 @@ The Udvide-Webinterface represents the highest level in the applied three tier a
 Through the webinterface a building administrator is able to create and manage accounts for those user who are responsible for marked objects. This includes user authorization as well as object creation, changing and deleting.
 
 The Webinterface is implemented in HTML combined with JavaScript.
+
+# Use Cases
+## create target
+1. when the plus symbol over the list of targets is clicked the function [createTarget()](https://github.com/derElias/udvide-Server/wiki/CRUD#createtarget) is called  
+2. after the targetUpdateWindow has loadet, the user fills in the input fields "name" and "content" clicks the checkbox "active", clicks ether on the select button below the field for markers, which calls [markerPreviewFile()](https://github.com/derElias/udvide-Server/wiki/frontend#markerpreviewfile)or he clicks the generate button, which calls [markerGeneration](markerGeneration()|generates a marker and displays it to the webpage)
+3. when he clicks the map area below the marker area, the function [loadMapSelect()](https://github.com/derElias/udvide-Server/wiki/loadContent#loadmapselect) is called and a new window opens, where the user can select a map by clicking the select field. this calls [triggerMapPreview()](triggerMapPreview()|saves the selected map to local storage and calls showMapPriew())
