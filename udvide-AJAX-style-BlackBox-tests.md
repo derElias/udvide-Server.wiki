@@ -1,4 +1,4 @@
-[go back to: User](https://github.com/derElias/udvide-Server/wiki/Class-User)
+[go back to: Helper](https://github.com/derElias/udvide-Server/wiki/Class-Helper)
 
 # BlackBox Tests
 Common Scenarios were BlackBox Tested to allow for quick error response during development and to ensure a certain quality standard without the time consumption of Unit-tests for everything and to allow easier testing for the system with all its parts, including the Vuforia Web Services API and the Database.
