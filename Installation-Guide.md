@@ -45,11 +45,11 @@ A DDL
 open settings.php in your favourite text-editor and look at line 17 and 18.
 Edit the second parameters to match an access to the MYSQL Database set up earlier
 Example:
-  `define('SQL_DB_SERVER', 'localhost');`
-  `define('SQL_DB_USERNAME', 'udvideUser');`
-  `define('SQL_DB_PASSWORD', 'Udvide123');`
-  `define('SQL_DB_NAME', 'udvide');`
-  `define('SQL_DB_CHARSET', 'utf8mb4');`
+    define('SQL_DB_SERVER', 'localhost');
+    define('SQL_DB_USERNAME', 'udvideUser');
+    define('SQL_DB_PASSWORD', 'Udvide123');
+    define('SQL_DB_NAME', 'udvide');
+    define('SQL_DB_CHARSET', 'utf8mb4');
 Do not change CHARSET or DB_NAME if you do not know what you are doing
 
 B DML
