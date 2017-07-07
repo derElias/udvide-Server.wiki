@@ -10,7 +10,7 @@ Würzburg-Schweinfurt
             * [main](https://github.com/derElias/udvide-Server/wiki/main)
             * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
             * [loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
-            * storage
+            * [storage](https://github.com/derElias/udvide-Server/wiki/storage)
    * Testcases
 * Backend
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
