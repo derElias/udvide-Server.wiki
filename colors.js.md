@@ -1,3 +1,5 @@
+[go back to: Markergeneration](https://github.com/derElias/udvide-Server/wiki/Markergeneration)
+
 # How to use?
 
 call colors_GetRandomColorBetween(arr) with
@@ -20,3 +22,5 @@ There is a sample method in colors.js It will create a color between white, red,
 # How it works:
 it calculates a line between a color and the previous and selects a random point on it, then uses this with the next color to get the next value.
 lines are calculated using vector addition and subtraction
+
+[go back to: Test-Cases](https://github.com/derElias/udvide-Server/wiki/Test-Cases)
