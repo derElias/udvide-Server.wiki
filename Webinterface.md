@@ -22,3 +22,5 @@ The Webinterface is implemented in HTML combined with JavaScript.
 2. the fills in a name and selects a image as a map from his device by clicking the select button. This calls the function [mapPreviewFile()](https://github.com/derElias/udvide-Server/wiki/frontend#mappreviewfile)  
 please note the [sizelimit 2MB](https://github.com/derElias/udvide-Server/wiki/Known-Bugs#limited-image-size) for the imagefile
 3. when the user clicks the save button, the function [sendMapCRUD()](https://github.com/derElias/udvide-Server/wiki/CRUD#sendmapcrud) is called and he returns to the Map View
+
+## assigning a target to a editor  
