@@ -26,16 +26,22 @@ represents the local storage contains the most important methods necessary for m
 |tempUser|temporary storage for an user object|
 |tempMap|temporary storage for a map object|
 
-
-
-|Methods||
-|---|---|
-|initialRead()|sends first Ajax request and calls loadHeader() and loadUserAndTargetTable()|
-|setMapList(printMethode)|sends Ajax request to get all maps, saves the values into the local storage and calls the given function|
-|setUserList(printMethode)|sends Ajax request to get all users, saves the values into the local storage and calls the given function|
-|setTargetList(printMethode)|sends Ajax request to get all targets, saves the values into the local storage and calls the given function|
-|toggleAssingment(subject)|toggles the relation of a target to an editor on and of and saves the value into the local storage|
-|setTempTargetMap()|copies the values of the values in the corresponding input fields into the local storage|
-|setPosition(event)|sets position of a target on a map and saves the values into the storage|
-|emptyCRUDStorage()|deletes all storage fields necessary for creating, updating, reading and deleting objects|
-|emptyStorage()|deletes all storage fields|
+# Methods  
+### initialRead()   
+sends first Ajax request and calls loadHeader() and loadUserAndTargetTable()   
+### setMapList(printMethode)   
+sends Ajax request to get all maps, saves the values into the local storage and calls the given function  
+### setUserList(printMethode)  
+sends Ajax request to get all users, saves the values into the local storage and calls the given function  
+### setTargetList(printMethode)   
+sends Ajax request to get all targets, saves the values into the local storage and calls the given function  
+### toggleAssingment(subject)    
+toggles the relation of a target to an editor on and of and saves the value into the local storage  
+### setTempTargetMap()  
+copies the values of the values in the corresponding input fields into the local storage  
+###  setPosition(event)    
+sets position of a target on a map and saves the values into the storage  
+### emptyCRUDStorage()    
+deletes all storage fields necessary for creating, updating, reading and deleting objects   
+### emptyStorage()  
+deletes all storage fields  
