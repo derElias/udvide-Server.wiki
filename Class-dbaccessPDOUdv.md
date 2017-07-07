@@ -1,61 +1,66 @@
 # Summary
 `dbaccessPDOUdv `  
-tbd
+manages an open connection to a sql database
+By storing a PDO in a singleton field, so during a request only one connection (to the database) has to be established.
 
-|public static methods||
-|---|---|
-|[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|tbd|
-|[prepareStatement(string $preparesql)](#preparestatement)|tbd|
-|[executeFetchStatement($executesql = null)](#executefetchstatement)|tbd|
-|[prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)](#prepareexecutestatementgetaffected)|tbd|
+|public static methods|
+|---|
+|[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|
+|[prepareStatement(string $preparesql)](#preparestatement)|
+|[executeFetchStatement($executesql = null)](#executefetchstatement)|
+|[prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)](#prepareexecutestatementgetaffected)|
 
 
 # Public Static Methods
 
 ### prepareExecuteFetchStatement
 `prepareExecuteFetchStatement(string $preparesql, $executesql = null)`  
-tbd
+creates Prepared Statement and fetches the result rows associativly.
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|preparesql|(prepared) SQL-Statement|
+|executesql|Array of inserted/unsave values|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|Array|Array of associative arrays representing the rows|
 
 ### prepareStatement
 `prepareStatement(string $preparesql)`
-tbd
+Prepares Statement
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|preparesql|(prepared) SQL-Statement|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|true|indicates success|
 
 ### executeFetchStatement
 `executeFetchStatement($executesql = null)`
-tbd
+sends the request and fetches the result rows associativly.
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|executesql|Array of inserted/unsave values|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|Array|Array of associative arrays representing the rows|
+|false|result is empty|
 
 ### prepareExecuteStatementGetAffected
 `prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)`
-tbd
+creates Prepared Statement and fetches the affected row identifiers.
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|preparesql|(prepared) SQL-Statement|
+|executesql|Array of inserted/unsave values|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|Array|Array of affected row identifiers|
+|false|result is empty|
