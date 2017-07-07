@@ -1,11 +1,3 @@
-**Test:** Test Name   
-**Steps:** Steps to reproduce   
-1.)    
-2.)   
-**Expected Result:**  What should happen   
-**Observation:**  What actually happens  
-
-
 **Test:** wrong password login 
 **Steps:**     
 1.) type in a valid username  
