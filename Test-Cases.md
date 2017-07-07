@@ -154,6 +154,8 @@ When logged out or when the page is reloaded and the user logged in again, the c
 3.) click on the rectangle under the marker to select a map   
 4.) click on the dropdown menu an select a map 
 5.) ckick on the map to set a position for the marker
-6.) click on the save button
-**Expected Result:**   
-The select window closes and the map is shown in the updatewindow of the target.
+6.) click on the save button  
+**Expected Result:**     
+The select window closes and the map is shown in the updatewindow of the target.  With the position of the marker indicatet by a red dot
+**Observation**
+The select window closes and the map is shown in the updatewindow of the target.  But the red dot which indicates the position [scales with the size of the image](https://github.com/derElias/udvide-Server/wiki/Known-Bugs#position-indication-on-maps-scales-with-size-of-image)
