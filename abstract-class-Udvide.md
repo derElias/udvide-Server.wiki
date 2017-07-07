@@ -1,3 +1,4 @@
+[go back to: Class-dbaccessPDOUdv](https://github.com/derElias/udvide-Server/wiki/Class-dbaccessPDOUdv)
 # Summary
 `Udvide`  
 abstract class. extends udvide_entity and implements Json_Serializable  
@@ -66,3 +67,5 @@ Converts all protected and public fields of an instance to an Array, while conve
 |Returns||
 |---|---|
 |array|assoc. Array serializable|
+
+[<div align="right">go on to: Class-Target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
