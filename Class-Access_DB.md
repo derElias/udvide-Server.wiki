@@ -14,15 +14,16 @@ tbd
 
 ### prepareExecuteFetchStatement
 `prepareExecuteFetchStatement(string $preparesql, $executesql = null)`  
-tbd
+creates Prepared Statement and fetches the result rows associativly.
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|preparesql|(prepared) SQL-Statement|
+|executesql|Array of inserted/unsave values|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|---|Array of associative arrays representing the rows|
 
 ### prepareStatement
 `prepareStatement(string $preparesql)`
