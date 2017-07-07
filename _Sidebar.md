@@ -6,11 +6,10 @@ Würzburg-Schweinfurt
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
 * Frontend
    * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
-      * JavaScript
-         * [main](https://github.com/derElias/udvide-Server/wiki/main)
-         * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
-         * [loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
-         * [storage](https://github.com/derElias/udvide-Server/wiki/storage)
+      * [main](https://github.com/derElias/udvide-Server/wiki/main)
+      * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
+      * [loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
+      * [storage](https://github.com/derElias/udvide-Server/wiki/storage)
    * Testcases
 * Backend
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
