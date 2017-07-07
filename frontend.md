@@ -10,4 +10,9 @@ contains methods necessary for small appearance changes of the webpage.
 |showMapPreview(f)|displays the image of the selected map on the webpage|
 |toggleMarkEntry(i)|adds or removes the the classname "entryboxMarked" to the corresponding HTML element |
 |markEntries(i)|adds or removes the the classname "entryboxMarked" to the corresponding HTML elements|
-|unmarkEverything()|removes the the classname "entryboxMarked" from all HTML elements|
+|unmarkEverything()|removes the the classname "entryboxMarked" from all HTML elements|  
+  
+#important Methods
+
+### markerPreviewFile()
+lets the user load up a JPG for a marker and displays and on webpage
