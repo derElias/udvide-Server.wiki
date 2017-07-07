@@ -60,7 +60,7 @@ deletes local storage, copies given element from the array 'targetList' and pass
 checks, if a user is already created or updated presently. In this case the creation form is closed. Afterwards the local storage is deleted a another form is opened. 
 Futhermore the method sets field `verb` on `create` and calls Method `loadUpdateField()`. The variable `creatingUserCurrently`is set on `true`. This value will be changed when local storrage is deleted by `emptyCRUDStorage` or the request is sended by `sendUserCRUD`.
 
-### updateuser
+### updateUser
 `updateUser(i)`
 
 |Parameters||
@@ -69,7 +69,7 @@ Futhermore the method sets field `verb` on `create` and calls Method `loadUpdate
 checks, if a user is already created or updated presently. In this case the creation form is closed. Afterwards the local storage is deleted a another form is opened. 
 Afterwards the method deletes the local storage, sets field `verb` on `update`, copies given user into local storage and calls Method `loadUpdateField()`.The variable `creatingUserCurrently`is set on `true`. This value will be changed when local storrage is deleted by `emptyCRUDStorage` or the request is sended by `sendUserCRUD`.
 
-### deleteuser
+### deleteUser
 `deleteUser(i)`
 
 |Parameters||
@@ -86,7 +86,7 @@ creates target object form the user input in the target update window and the lo
 `createMap()`
 deletes local storage, sets field `verb` on `create` and calls Method `loadMapUpdateWindow()`.
 
-### updatemap
+### updatMemap
 `updateMap(i)`
 
 Parameters||
@@ -94,7 +94,7 @@ Parameters||
 
 deletes local storage, sets field `verb` on `update`, copies given map into local storage and calls method `loadMapUpdateWindow()`.
 
-### deletemap
+### deleteMap
 `deleteMap(i)`
 
 |Parameters||
