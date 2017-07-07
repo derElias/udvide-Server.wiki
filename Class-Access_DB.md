@@ -23,7 +23,9 @@ creates Prepared Statement and fetches the result rows associativly. Returns `fa
 
 |Returns||
 |---|---|
-|---|Array of associative arrays representing the rows|
+|Array|Array of associative arrays representing the rows|
+|false|result is empty|
+
 
 ### prepareStatement
 `prepareStatement(string $preparesql)`
