@@ -44,7 +44,7 @@ A target object is the internal representation of the marker which is used to id
 |[getImage()](#getimage)|getter for image field|
 |[getImageAsRawJpg()](#getimageasrawjpg)|getter for image field with a return value as raw file|
 |[getImageAsBase64Jpg()](#getimageasbase64jpg)|getter for image field with a return value as a 64base coded JPG file|
-|[getImageAsDataUrlJpg()](#getimageasdataurljpg)|tbd|
+|[getImageAsDataUrlJpg()](#getimageasdataurljpg)|return image url-coded|
 |[getHeight()](#getheight)|getter for height field|
 |[getWidth()](#getwidth)|getter for width field|
 |[getName()](#getname)|getter for name|
