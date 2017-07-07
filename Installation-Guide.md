@@ -40,7 +40,7 @@ Go to the projects root folder and execute
 
 11. Database setup:
 
-A DDL
+11.1 DDL
 
 open settings.php in your favourite text-editor and look at line 17 and 18.
 Edit the second parameters to match an access to the MYSQL Database set up earlier
@@ -54,7 +54,7 @@ Example:
 
 Do not change CHARSET or DB_NAME if you do not know what you are doing
 
-B DML
+11.2 DML
 
 You can fill the System with a sample DataSet by sending a GET request to localhost/setup.php
 e.g. using a browser and navigating there.
@@ -77,9 +77,9 @@ if you see a login mask you are good.
 14. First steps
 The first thing you should do, if you set up using setup.php, is changing the password for the root account.
 To do this,
-  1. log in using 'root' as username and 'plzHackMe' as password, 
-  2. click on the "[root] root" user (yourself)
-  3. type in a new password in the "password" field
-  4. click the little save icon
+  14.1. log in using 'root' as username and 'plzHackMe' as password, 
+  14.2. click on the "[root] root" user (yourself)
+  14.3. type in a new password in the "password" field
+  14.4. click the little save icon
 
 15. refresh the site and login with your new credentials.
