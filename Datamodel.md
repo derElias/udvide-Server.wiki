@@ -1,3 +1,5 @@
+[go back to: BlackBox-tests](https://github.com/derElias/udvide-Server/wiki/udvide-AJAX-style-BlackBox-tests)
+
 # Entity Relationship Model
 
 ![Entity Relationship Model](https://github.com/derElias/udvide-Organisation/blob/master/ERM4.png)
@@ -46,3 +48,5 @@ Both keys are necessary to identify an editor correct.
 
 # Implementation
 for a view of the concrete implementation please have a look at the [source code](https://github.com/derElias/udvide-Server/blob/master/MySQLDBDDL.sql)
+
+[<div align="right">go on to: Known-Bugs](https://github.com/derElias/udvide-Server/wiki/Known-Bugs)
