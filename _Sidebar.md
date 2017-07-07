@@ -2,6 +2,7 @@ Programming Project <br />
 at University of Applied Sciences <br />
 Würzburg-Schweinfurt
 
+* [Requirements for Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
 * Frontend
    * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
@@ -23,5 +24,4 @@ Würzburg-Schweinfurt
     * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
     * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
 * Known Bugs
-* [Requirements for Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
 * [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
