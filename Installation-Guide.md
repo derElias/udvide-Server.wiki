@@ -63,14 +63,14 @@ BBT/Editor (iAmBad)
 To run the Black Box Tests BBT/Admin and BBT/Editor are required
 root is basically required for anything.
 
-11. DELETE setup.php for secuity reasons
+12. DELETE setup.php for secuity reasons
 
-12. Check if Udvide Starting Page is available <br />
+13. Check if Udvide Starting Page is available <br />
 Point your browser on <br />
 `http://127.0.0.1`
 if you see a login mask you are good.
 
-13. First steps
+14. First steps
 The first thing you should do, if you set up using setup.php, is changing the password for the root account.
 To do this,
   1. log in using 'root' as username and 'plzHackMe' as password, 
@@ -78,4 +78,4 @@ To do this,
   3. type in a new password in the "password" field
   4. click the little save icon
 
-14. refresh the site and login with your new credentials.
+15. refresh the site and login with your new credentials.
