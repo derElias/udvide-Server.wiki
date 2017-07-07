@@ -34,3 +34,4 @@ Würzburg-Schweinfurt
     * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
 * [Known Bugs](https://github.com/derElias/udvide-Server/wiki/Known-Bugs)
 * [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
+* 
