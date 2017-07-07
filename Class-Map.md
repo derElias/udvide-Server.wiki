@@ -132,7 +132,7 @@ Accepts GD Resource, JPG string, base64 JPG string and DataURI encoded JPG strin
 usual Getter for Name and Image
 
 ### getterWithTypeConversion
-`ImageAsRawJpg()`, `getImageAsBase64Jpg()`, ´getImageAsDataUrlJpg()´
+`ImageAsRawJpg()`, `getImageAsBase64Jpg()`, `getImageAsDataUrlJpg()`
 get the respective Property in the respective Format
 
 |Returns||
