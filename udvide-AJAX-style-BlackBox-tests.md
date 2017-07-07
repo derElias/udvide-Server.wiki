@@ -1,3 +1,5 @@
+[go back to: User](https://github.com/derElias/udvide-Server/wiki/Class-User)
+
 # BlackBox Tests
 Common Scenarios were BlackBox Tested to allow for quick error response during development and to ensure a certain quality standard without the time consumption of Unit-tests for everything and to allow easier testing for the system with all its parts, including the Vuforia Web Services API and the Database.
 
@@ -10,6 +12,4 @@ The test are aimed to find structural and semantic errors during initialization 
 
 The collections can be found in the tests/BlackBox folder, if you want to confirm the results yourself
 
-## Maps
-
-### create
+[<div align="right">go on to: Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
