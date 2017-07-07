@@ -14,7 +14,7 @@ tbd
 
 ### prepareExecuteFetchStatement
 `prepareExecuteFetchStatement(string $preparesql, $executesql = null)`  
-creates Prepared Statement and fetches the result rows associativly. Returns `false` if the result is empty.
+creates Prepared Statement and fetches the result rows associativly.
 
 |Parameters||
 |---|---|
@@ -29,36 +29,38 @@ creates Prepared Statement and fetches the result rows associativly. Returns `fa
 
 ### prepareStatement
 `prepareStatement(string $preparesql)`
-tbd
+Prepares Statement
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|preparesql|(prepared) SQL-Statement|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|true|indicates success|
 
 ### executeFetchStatement
 `executeFetchStatement($executesql = null)`
-tbd
+sends the request and fetches the result rows associativly.
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|executesql|Array of inserted/unsave values|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|Array|Array of associative arrays representing the rows|
+|false|result is empty|
 
 ### prepareExecuteStatementGetAffected
-`prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)`
-tbd
+creates Prepared Statement and fetches the affected row identifiers.
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|preparesql|(prepared) SQL-Statement|
+|executesql|Array of inserted/unsave values|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|Array|Array of affected row identifiers|
+|false|result is empty|
