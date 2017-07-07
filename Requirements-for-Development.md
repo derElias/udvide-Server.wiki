@@ -22,4 +22,4 @@ Developers should be able to define classes and initialize attributes.
 The datastructures are defined in Structured Query Language. <br />
 Developers should be able to define tables and understand an entity relationship model. He should use primary and foreign keys and is able to use constraints.
 
-[<div align="right">Go To: FlashlightButton](https://github.com/derElias/udvide-Organisation/wiki)
+[<div align="right">Go To: Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
