@@ -10,4 +10,9 @@ The Webinterface is implemented in HTML combined with JavaScript.
 2. after the targetUpdateWindow has loadet, the user fills in the input fields "name" and "content" clicks the checkbox "active", clicks ether on the select button below the field for markers, which calls [markerPreviewFile()](https://github.com/derElias/udvide-Server/wiki/frontend#markerpreviewfile)or he clicks the generate button, which calls [markerGeneration](markerGeneration()|generates a marker and displays it to the webpage)  
 3. when he clicks the map area below the marker area, the function [loadMapSelect()](https://github.com/derElias/udvide-Server/wiki/loadContent#loadmapselect) is called and a new window opens, where the user can select a map by clicking the select field. This calls[triggerMapPreview()](https://github.com/derElias/udvide-Server/wiki/frontend#triggermappreview) and the selected map is shown in the designated area.  
 4. When the user now clicks the save button, the function [setTempTargetMap()](https://github.com/derElias/udvide-Server/wiki/storage#settemptargetmap) is called and the user returns to the target update window, where the inputs, which he has already set before are filled in.  
-5. After the user clicks the save button in the target update window, the method [sendTargetCrud](https://github.com/derElias/udvide-Server/wiki/CRUD#sendtargetcrud) is called and he returns to the Main View  
+5. After the user clicks the save button in the target update window, the method [sendTargetCrud()](https://github.com/derElias/udvide-Server/wiki/CRUD#sendtargetcrud) is called and he returns to the Main View 
+
+## create user
+1. when the plus symbol over the list of users is clicked the function [createUser()](https://github.com/derElias/udvide-Server/wiki/CRUD#createuser) is called
+2. the user then selects the role with the dropdown menu which calls the function [editorcheck()](https://github.com/derElias/udvide-Server/wiki/loadContent#editorcheck)  
+3. the user and fills in the input fields an clicks the save button which calls the function [sendUserCrud()](https://github.com/derElias/udvide-Server/wiki/CRUD#sendusercrud)
