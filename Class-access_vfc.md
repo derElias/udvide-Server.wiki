@@ -94,4 +94,4 @@ supports calls by setting the common headers and sending
 |---|---|
 |HTTP_Request2/HTTP_Response2|contains the answer from VWS|
 
-[go on to: Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
+[<div align="right">go on to: Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
