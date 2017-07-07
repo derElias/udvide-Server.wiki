@@ -163,3 +163,4 @@ The select window closes and the map is shown in the updatewindow of the target.
 **Expected Result:**     
 The Editor is now assigned to the target and able to see it in the editor view  
 **Observation**  
+The Editor is now assigned to the target and able to see it in the editor view  
