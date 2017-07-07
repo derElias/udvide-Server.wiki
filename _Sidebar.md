@@ -8,7 +8,7 @@ Würzburg-Schweinfurt
       * Content Management
          * JavaScript
             * main
-            * CRUD
+            * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
             * loadContent
             * storage
    * Testcases
