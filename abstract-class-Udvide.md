@@ -5,8 +5,8 @@ abstract class. extends udvide_entity and implements Json_Serializable
 Represents the main actors from the CMS: targets, users, maps  
 Objects inheriting from this will be [Serializable](#jsonSerialize), and can be constructed [from a JSON string](#fromjson), an [Associative Array](#fromarray) or be [loaded from a Database](#fromdb) by calling their magic methods [__get]() and [__set]() via the method [set()]() from [udvide_entity]()
 
-|public methods||
-|---|---|
+|public methods|||
+|---|---|---|
 |[fromDB(string $name = '')](#fromdb)|implemented|creates an Instance from Database|
 |[fromArray(array $array = null)](#fromarray)|implemented|creates an Instance from an array|
 |[fromJSON(string $json = '')](#fromjson)|implemented|creates an Instance from a JSON string|
