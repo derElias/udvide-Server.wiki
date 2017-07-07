@@ -26,16 +26,8 @@ represents the local storage contains the most important methods necessary for m
 |tempMap|temporary storage for a map object|
 
 
-# Methods
 
-### initialRead
-
-
-
-sends first Ajax request
-
-
-|Parameters||
+|# Methods||
 |---|---|
 |initialRead()|sends first Ajax request and calls loadHeader() and loadUserAndTargetTable()|
 |setMapList(printMethode)|sends Ajax request to get all maps, saves the values into the local storage and calls the given function|
