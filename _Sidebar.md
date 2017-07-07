@@ -4,14 +4,14 @@ Würzburg-Schweinfurt
 
 * [Requirements for Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
-* Frontend
+* Application Layer
    * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
       * [main](https://github.com/derElias/udvide-Server/wiki/main)
       * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
       * [loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
       * [storage](https://github.com/derElias/udvide-Server/wiki/storage)
-   * Testcases
-* Backend
+   * [Testcases Webinterface](https://github.com/derElias/udvide-Server/wiki/Test-Cases)
+* Business Logic
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
     * [Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
     * [dbaccessPDOUdv](https://github.com/derElias/udvide-Server/wiki/Class-dbaccessPDOUdv)
@@ -19,7 +19,7 @@ Würzburg-Schweinfurt
   * [Markergeneration](https://github.com/derElias/udvide-Server/wiki/Markergeneration)
   * [Colour](https://github.com/derElias/udvide-Server/wiki/colors.js)
   * Testcases
-* [Database](https://github.com/derElias/udvide-Server/wiki/Datamodel)
+* Database
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
     * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
     * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
