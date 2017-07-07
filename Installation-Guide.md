@@ -1,3 +1,5 @@
+[go back to:Known-Bugs](https://github.com/derElias/udvide-Server/wiki/Known-Bugs)
+
 Please note, that the only recommended operation system is [Ubuntu Server Edition 16.04.](http://releases.ubuntu.com/16.04/). Due to it's design as a webapplication Udvide Webserver should run on other [LAMP](https://github.com/derElias/udvide-Server/wiki/Serverstructure)-Systems, too. The installation process might be different. 
 
 1. Install Apache2 Webserver in standard version <br />
