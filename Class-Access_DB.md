@@ -4,10 +4,10 @@ tbd
 
 |public static methods||
 |---|---|
-|[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|tbd|
-|[prepareStatement(string $preparesql)](#preparestatement)|tbd|
-|[executeFetchStatement($executesql = null)](#executefetchstatement)|tbd|
-|[prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)](#prepareexecutestatementgetaffected)|tbd|
+|[prepareExecuteFetchStatement(string $preparesql, $executesql = null)](#prepareexecutefetchstatement)|
+|[prepareStatement(string $preparesql)](#preparestatement)|
+|[executeFetchStatement($executesql = null)](#executefetchstatement)|
+|[prepareExecuteStatementGetAffected(string $preparesql, $executesql = null)](#prepareexecutestatementgetaffected)|
 
 
 # Public Static Methods
