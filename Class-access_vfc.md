@@ -1,3 +1,5 @@
+[Go back to: Test Cases](https://github.com/derElias/udvide-Server/wiki/Test-Cases)
+
 # Summary
 Represents a Request to send to vuforia web service. It builds from the values set a valid request according to the guidelines described at [their Documentation](https://library.vuforia.com/articles/Solution/How-To-Use-the-Vuforia-Web-Services-API)
 
@@ -91,3 +93,5 @@ supports calls by setting the common headers and sending
 |Return Value||
 |---|---|
 |HTTP_Request2/HTTP_Response2|contains the answer from VWS|
+
+[go on to: Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
