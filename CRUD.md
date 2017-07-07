@@ -22,14 +22,17 @@ This file includes all functions necessary for communication about creating, upd
 # Methods
 ### sendAjax
 `sendAjax(object, subject, verb, callbackMethod)`
-tbd
 
 |Parameters||
 |---|---|
-|object|tbd|
-|subject|tbd|
-|verb|tbd|
-|callbackMethod|tbd|
+|object|currently changed object, which shall be passed|
+|subject|type of the corresponding object|
+|verb|concrete Command to the backend: "create", "update", "delete"|
+|callbackMethod|function, which is called when the state of the request changes|
+
+This method represents the general gateway to the backend. Most changes done by the user and saved in the local storrage is communicated to the backend through this method.<br />
+   * prepares HTTP-Request
+   *
 
 ### createEntry
 `createEntry()`
