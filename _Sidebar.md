@@ -27,7 +27,6 @@ Würzburg-Schweinfurt
         * [User](https://github.com/derElias/udvide-Server/wiki/Class-User)
       * [Editor](https://github.com/derElias/udvide-Server/wiki/Class-Editor)
   * [Testcases BlackBox Tests](https://github.com/derElias/udvide-Server/wiki/udvide-AJAX-style-BlackBox-tests)
-  * Unit Tests(?)
 * Database
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
     * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
