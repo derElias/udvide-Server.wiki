@@ -6,6 +6,7 @@ Würzburg-Schweinfurt
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
 * Application Layer
    * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
+      * [frontend](https://github.com/derElias/udvide-Server/wiki/frontend)
       * [main](https://github.com/derElias/udvide-Server/wiki/main)
       * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
       * [loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
