@@ -15,3 +15,5 @@ interprets the response from the Ajax request and calls initialRead() when login
 calls sendLoginData() when enter key is pressed  
 ### logout()  
 calls loadLogin(), emptyHeader()and emptyStorage()
+
+[<div align="right">go on to: CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
