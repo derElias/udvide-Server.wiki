@@ -1,3 +1,5 @@
+[go back to: Database-Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
+
 # Summary
 `access_DB`  
 This class offers fallback mechanisms for classes managing an open connection to a sql database
@@ -64,3 +66,5 @@ creates Prepared Statement and fetches the affected row identifiers.
 |---|---|
 |Array|Array of affected row identifiers|
 |false|result is empty|
+
+[<div align="right">go on to: Class-dbaccessPDOUdv](https://github.com/derElias/udvide-Server/wiki/Class-dbaccessPDOUdv)
