@@ -25,7 +25,7 @@ Würzburg-Schweinfurt
         * [Target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
         * [Map](https://github.com/derElias/udvide-Server/wiki/Class-Map)
         * [User](https://github.com/derElias/udvide-Server/wiki/Class-User)
-      * [Editor](https://github.com/derElias/udvide-Server/wiki/Class-Editor)
+      * Editor
     * [Helper](https://github.com/derElias/udvide-Server/wiki/Class-Helper)
   * [Testcases BlackBox Tests](https://github.com/derElias/udvide-Server/wiki/udvide-AJAX-style-BlackBox-tests)
 * Database
