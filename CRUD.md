@@ -3,20 +3,20 @@ This file includes all functions necessary for communication about creating, upd
 
 |Methods||
 |---|---|
-|[sendAjax(object, subject, verb, callbackMethod)](#sendajax)|passes changes from local storrage to the backend by ajax requests|
+|[sendAjax(object, subject, verb, callbackMethod)](#sendajax)|passes changes from local storage to the backend by ajax requests|
 |[createTarget()](#createtarget)|loads target update window and prepares communication to backend|
-|[updateTarget(i)](#updatetarget)|refreshes target information, prepares communication and copies corresponding target in local storrage|
-|[deleteTarget(i)](#deletetarget)|deletes target object form local storrage and sends delete request to backend|
+|[updateTarget(i)](#updatetarget)|refreshes target information, prepares communication and copies corresponding target in local storage|
+|[deleteTarget(i)](#deletetarget)|deletes target object form local storage and sends delete request to backend|
 |[createUser()](#createuser)|loads user update field and prepares communication to backend|
-|[updateUser(i)](#updateuser)|refreshes user information, prepares communication and copies corresponding user in local storrage|
-|[deleteUser(i)](#deleteuser)|deletes user object form local storrage and sends delete request to backend|
+|[updateUser(i)](#updateuser)|refreshes user information, prepares communication and copies corresponding user in local storage|
+|[deleteUser(i)](#deleteuser)|deletes user object form local storage and sends delete request to backend|
 |[sendTargetCRUD()](#sendtargetcrud)|passes target changes to the backend|
 |[createMap()](#createmap)|loads map update window and prepares communication to backend|
-|[updateMap(i)](#updatemap)|refreshes map information, prepares communication and copies corresponding user in local storrage|
-|[deleteMap(i)](#deleteMap)|deletes map object form local storrage and sends delete request to backend|
+|[updateMap(i)](#updatemap)|refreshes map information, prepares communication and copies corresponding user in local storage|
+|[deleteMap(i)](#deleteMap)|deletes map object form local storage and sends delete request to backend|
 |[sendMapCRUD()](#sendMapCRUD)|passes map changes to the backend|
 |[sendUserCRUD()](#sendusercrud)|passes user changes to the backend|
-|[clickedEntry(i, subject, entrytype)](#clickeentry)| saves changes of the editor-target-relations to the local storrage|
+|[clickedEntry(i, subject, entrytype)](#clickeentry)| saves changes of the editor-target-relations to the local storage|
 |[sendEditorUpdate()](#sendeditorupdate)| passes changes of the editor-target-relation to the backend|
 
 # Methods
@@ -30,39 +30,41 @@ This file includes all functions necessary for communication about creating, upd
 |verb|concrete Command to the backend: "create", "read", "readAll", "update", "delete"|
 |callbackMethod|function, which is called when the state of the request changes|
 
-This method represents the general gateway to the backend. Most changes done by the user and saved in the local storrage is communicated to the backend through this method.<br />
+This method represents the general gateway to the backend. Most changes done by the user and saved in the local storage is communicated to the backend through this method.<br />
 It prepares HTTP-Request by combining the given parameters and sends it to the file ajax.php. The callbackMethod may be used to check the success of the communication or proccess requested information.<br />
    * in case of the verb `readAll`object parameter is ignored
-   * in case of the verb `update` the global variable `updateSubject` is read from the local storrage and added
-
-
-
-### createEntry
-`createEntry()`
-tbd
-
-### selectMap
-`selectMap()`
-tbd
+   * in case of the verb `update` the global variable `updateSubject` is read from the local storage and added
 
 ### createTarget
 `createTarget()`
-tbd
+deletes local storage, sets field `verb` on `create` and calls Method `loadTargetUpdateWindow()`.
 
 ### updateTarget
 `updateTarget(i)`
-tbd
 
 |Parameters||
-|---|---|
+|i|index of corresponding element in the array `targetList`|
+
+deletes local storage, sets field `verb` on `update`, copies given target into local storage and calls Method `loadTargetUpdateWindow()`.
 
 ### deleteTarget
 `deleteTarget(i)`
-tbd
+
+|Parameters||
+|i|index of corresponding element in the array `targetList`|
+
+deletes local storage, copies given element from the array 'targetList' and passes request to backend. Note, that this implies a call of the method `sendAjax`.
 
 ### createUser
 `createUser()` 
-tbd
+checks, if a user is already created or updated presently. In this case the creation form is closed. Afterwards the local storage is deleted a another form is opened. 
+Futhermore the method sets field `verb` on `create` and calls Method `loadUpdateField()`.
+
+### updateTarget
+`updateTarget(i)`
+
+|Parameters||
+|i|index of corresponding element in the array `targetList`|
 
 ### updateuser
 `updateUser(i)`
