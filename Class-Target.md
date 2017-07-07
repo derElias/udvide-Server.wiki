@@ -26,9 +26,7 @@ A target object is the internal representation of the marker which is used to id
 |[read()](#read)|reads specified fields|
 |[readAll()](#readall)|reads all fields of the target object|
 |[create()](#create)|creates a new target|
-|[update(string $subject = null)](#update)|tbd|
-|[pdbupdate($subject)](#pdbupdate)|tbd|
-|[pvfupdateobject()](#pvfupdateobject)|tbd|
+|[update(string $subject = null)](#update)|overwrites the obsolete target object with the given one|
 |[delete()](#delete)|don't show this marker anymore|
 |[__set(string $name, $value)](#set)|setter for a given field|
 |[__get(string $name)](#get)|getter for a given field|
