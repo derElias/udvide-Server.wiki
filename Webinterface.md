@@ -16,3 +16,8 @@ The Webinterface is implemented in HTML combined with JavaScript.
 1. when the plus symbol over the list of users is clicked the function [createUser()](https://github.com/derElias/udvide-Server/wiki/CRUD#createuser) is called
 2. the user then selects the role with the dropdown menu which calls the function [editorcheck()](https://github.com/derElias/udvide-Server/wiki/loadContent#editorcheck)  
 3. the user and fills in the input fields an clicks the save button which calls the function [sendUserCrud()](https://github.com/derElias/udvide-Server/wiki/CRUD#sendusercrud)
+
+## create map
+1. when the plus symbol over the list of maps is clicked the function [createMap()](https://github.com/derElias/udvide-Server/wiki/CRUD#createmap) is called and a Window for userinput is opened.
+2. the fills in a name and selects a image as a map from his device by clicking the select button. This calls the function[mapPreviewFile()](https://github.com/derElias/udvide-Server/wiki/frontend#mappreviewfile)
+3. when the user clicks the save button, the function [sendMapCRUD()](https://github.com/derElias/udvide-Server/wiki/CRUD#sendmapcrud) is called and he returns to the Map View
