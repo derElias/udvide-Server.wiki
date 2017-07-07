@@ -1,3 +1,5 @@
+[go back to: main](https://github.com/derElias/udvide-Server/wiki/main)
+
 # Summary
 This file includes all functions necessary for communication about creating, updating and deleting objects to the content management system.
 
@@ -120,3 +122,5 @@ creates map object form the user input in the map update window. In the case the
 |entrytype|type of the element "user" or "target"|
 
 decides which functions to call [sendEditorUpdate()](#sendeditorupdate), [toggleAssingment(subject)](https://github.com/derElias/udvide-Server/wiki/storage#toggleassingmentsubject), [toggleMarkEntry(i), markEntries(i), unmarkEverything()](https://github.com/derElias/udvide-Server/wiki/frontend#togglemarkentryi)
+
+[<div align="right">go on to: loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
