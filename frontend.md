@@ -7,7 +7,7 @@ lets the user load up a JPG for a marker and displays and on webpage
 ### markerGeneration()  
 generates a marker and displays it to the webpage  
 ### mapPreviewFile()  
-lets the user load up a JPG for a map and displays ot on webpage  
+lets the user load up a JPG for a map and displays it on webpage  
 ### triggerMapPreview()  
 saves the selected map to local storage and calls showMapPriew()  
 ### showMapPreview(f)  
