@@ -3,7 +3,8 @@ Please note, that the only recommended operation system is [Ubuntu Server Editio
 1. Install Apache2 Webserver in standard version <br />
 `sudo apt-get -y install apache2`
 
-2. Install MySQL Server <br />
+2. Install a MySQL Server <br />
+e.g.
 `sudo apt-get install mysql-server mysql-client` <br />
 Provide a password for the root user.
 
@@ -12,27 +13,68 @@ Provide a password for the root user.
 `sudo apt-get update` <br />
 `sudo apt-get install php7.1 php7.1-mysql` <br />
 
-4. Install PHP-Pear <br />
-`apt-get install php-pear`
-
-5. Install HTTP Request 2 <br />
-`pear install HTTP_Request2`
-
-6. Restart Apache2 <br />
+4. Restart Apache2 <br />
 `sudo systemctl restart apache2`
 
-7. Check if Apache2 is available <br />
+5. Check if Apache2 is available <br />
 Open browser and point it on <br />
-`http://128.0.0.1` <br />
+`http://127.0.0.1` <br />
 Apache2 Default Page should be shown in your browser window.
 
-8. Change Directory to Apache2 Webapplication Folder <br />
+6. Optional: Install phpMyAdmin
+For easier maintenance follow [these instructions](https://docs.phpmyadmin.net/en/latest/setup.html#linux-distributions) to install phpMyAdmin
+
+7. Change Directory to Apache2 Webapplication Folder <br />
 `cd /var/www/html`
 
-9. clone Udivde Server Repository <br />
+7. clone Udivde Server Repository <br />
 `git clone https://github.com/derElias/udvide-Server.git` <br />
-Apache2 index.php is replaced and redirects now to Udvides Starting Page
 
-10. Check if Udvide Starting Page is available <br />
+8. Install composer <br />
+[follow the instructions on this page: getcomposer.org](https://getcomposer.org/doc/00-intro.md)
+udvide will work with either a local or a global install
+
+9. Use Composer to install all dependencies <br />
+Go to the projects root folder and execute
+`composer install`
+
+10. Database setup:
+A DDL
+open settings.php and look at line 17 and 18.
+Edit the second parameters to match an access to the MYSQL Database set up earlier
+Example:
+  `define('SQL_DB_SERVER', 'localhost');`
+  `define('SQL_DB_USERNAME', 'udvideUser');`
+  `define('SQL_DB_PASSWORD', 'Udvide123');`
+  `define('SQL_DB_NAME', 'udvide');`
+  `define('SQL_DB_CHARSET', 'utf8mb4');`
+Do not change CHARSET or DB_NAME if you do not know what you are doing
+
+B DML
+You can fill the System with a sample DataSet by sending a GET request to localhost/setup.php
+e.g. using a browser and navigating there.
+This DataSet seta up the following users (passwords):
+
+root (plzHackMe),
+BBT/Admin (iAmBad),
+BBT/Editor (iAmBad)
+
+To run the Black Box Tests BBT/Admin and BBT/Editor are required
+root is basically required for anything.
+
+11. DELETE setup.php for secuity reasons
+
+12. Check if Udvide Starting Page is available <br />
 Point your browser on <br />
-`http://128.0.0.1`
+`http://127.0.0.1`
+if you see a login mask you are good.
+
+13. First steps
+The first thing you should do, if you set up using setup.php, is changing the password for the root account.
+To do this,
+  1. log in using 'root' as username and 'plzHackMe' as password, 
+  2. click on the "[root] root" user (yourself)
+  3. type in a new password in the "password" field
+  4. click the little save icon
+
+14. refresh the site and login with your new credentials.
