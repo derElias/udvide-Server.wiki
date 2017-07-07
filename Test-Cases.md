@@ -7,21 +7,21 @@
 
 
 **Test:** wrong password login 
-**Steps:** Steps to reproduce    
+**Steps:**     
 1.) type in a valid username  
 2.) type in a invalid password  
 **Expected Result:**  "Login Fehlgeschlagen!!!" gets displayed   
 **Observation:** "Login Fehlgeschlagen!!!" gets displayed  
   
 **Test:** right password login for admin
-**Steps:** Steps to reproduce   
+**Steps:**   
 1.) type in a valid username for a administrator
 2.) type in a valid password for a administrator
 **Expected Result:**  Main View gets displayed
 **Observation:** Main View gets displayed  
   
 **Test:** right password login for editor  
-**Steps:** Steps to reproduce   
+**Steps:**    
 1.) type in a valid username for a editor  
 2.) type in a valid password for a editor  
 **Expected Result:**    
@@ -34,7 +34,7 @@ Only the logged in User gets displayed without update or delete Button
 the assigned targets still get displayed with a working delete Button  
   
 **Test:** creating a new user**creating a new user  
-**Steps:** Steps to reproduce   
+**Steps:**   
 1.) login as a admin  
 2.) click on the plus symbol over the list of users  
 3.) fill out the fields of the now shown updatefield  
@@ -45,7 +45,7 @@ When logged out or when the page is reloaded and the user logged in again, the c
 
 
 **Test:** updating a user**updating a user  
-**Steps:** Steps to reproduce   
+**Steps:**     
 1.) login as a admin  
 2.) click on the update symbol of one of the users in the List  
 3.) fill out the fields of the now shown updatefield  
@@ -56,7 +56,7 @@ the old user disappears from the list of users.
 When logged out or when the page is reloaded and the user logged in again, the created user is still displayed at the top of the list.  
 
 **Test:** creating a new map  
-**Steps:** Steps to reproduce   
+**Steps:**      
 1.) login as a admin   
 2.) click on "Switch to Map-View"  
 3.) click on the plus symbol over the list of maps  
@@ -68,7 +68,7 @@ When logged out or when the page is reloaded and the user logged in again, the c
 
 
 **Test:** updating a map  
-**Steps:** Steps to reproduce   
+**Steps:**   
 1.) login as a admin  
 2.) click on "Switch to Map-View"  
 3.) click on one of the update symbols of one of the maps  
@@ -79,7 +79,7 @@ The updatewindow closes and the new map is displayed at the top of the list of m
 When logged out or when the page is reloaded and the user logged in again, the created map is still displayed at the top of the list. 
 
 **Test:** creating a new target as a admin  
-**Steps:** Steps to reproduce   
+**Steps:**   
 1.) login as a admin  
 2.) click on the plus symbol over the list of targets  
 3.) click on der button with the markersymbol to generate a marker  
@@ -91,7 +91,7 @@ The updatewindow closes and the new target is displayed at the top of the list o
 When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the top of the list.   
   
 **Test:** updating a target as a admin   
-**Steps:** Steps to reproduce   
+**Steps:**   
 1.) login as a admin   
 2.) click on the update symbol of one of the targets in the list   
 3.) click on der button with the markersymbol to generate a marker    
