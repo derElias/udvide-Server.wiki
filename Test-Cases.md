@@ -152,9 +152,9 @@ When logged out or when the page is reloaded and the user logged in again, the c
 1.) login  
 2.) click on the update symbol of one of the targets in the list      
 3.) click on the rectangle under the marker to select a map   
-4.) click on the dropdown menu an select a map 
-5.) ckick on the map to set a position for the marker
-6.) click on the save button  
+4.) click on the dropdown menu an select a map  
+5.) ckick on the map to set a position for the marker  
+6.) click on the save button    
 **Expected Result:**     
 The select window closes and the map is shown in the updatewindow of the target.  With the position of the marker indicatet by a red dot
 **Observation**
