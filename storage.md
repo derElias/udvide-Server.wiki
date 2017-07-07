@@ -1,3 +1,5 @@
+[go back to: loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
+
 # Summary
 represents the local storage contains the most important methods necessary for managing it
 
@@ -45,3 +47,5 @@ sets position of a target on a map and saves the values into the storage
 deletes all storage fields necessary for creating, updating, reading and deleting objects   
 ### emptyStorage()  
 deletes all storage fields  
+
+[<div align="right">go on to: Markergeneration](https://github.com/derElias/udvide-Server/wiki/Markergeneration)
