@@ -10,11 +10,11 @@ Würzburg-Schweinfurt
       * [CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
       * [loadContent](https://github.com/derElias/udvide-Server/wiki/loadContent)
       * [storage](https://github.com/derElias/udvide-Server/wiki/storage)
+      * [Markergeneration](https://github.com/derElias/udvide-Server/wiki/Markergeneration)
+      * [Colour](https://github.com/derElias/udvide-Server/wiki/colors.js)
    * [Testcases Webinterface](https://github.com/derElias/udvide-Server/wiki/Test-Cases)
 * Business Logic
   * [Connection to Vuforia Webservice](https://github.com/derElias/udvide-Server/wiki/Class-access_vfc)
-  * [Markergeneration](https://github.com/derElias/udvide-Server/wiki/Markergeneration)
-  * [Colour](https://github.com/derElias/udvide-Server/wiki/colors.js)
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
     * [Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
     * [dbaccessPDOUdv](https://github.com/derElias/udvide-Server/wiki/Class-dbaccessPDOUdv)
