@@ -58,42 +58,56 @@ deletes local storage, copies given element from the array 'targetList' and pass
 ### createUser
 `createUser()` 
 checks, if a user is already created or updated presently. In this case the creation form is closed. Afterwards the local storage is deleted a another form is opened. 
-Futhermore the method sets field `verb` on `create` and calls Method `loadUpdateField()`. The variable `creatingUserCurrently`is set on `true`. This value will be changed when local storrage is deleted by `emptyCRUDStorage`sendUserCRUD` or the request is sended by `.
+Futhermore the method sets field `verb` on `create` and calls Method `loadUpdateField()`. The variable `creatingUserCurrently`is set on `true`. This value will be changed when local storrage is deleted by `emptyCRUDStorage` or the request is sended by `sendUserCRUD`.
 
-### updateTarget
-`updateTarget(i)`
+### updateuser
+`updateUser(i)`
 
 |Parameters||
 |i|index of corresponding element in the array `targetList`|
 
-### updateuser
-`updateUser(i)`
-tbd
+checks, if a user is already created or updated presently. In this case the creation form is closed. Afterwards the local storage is deleted a another form is opened. 
+Afterwards the method deletes the local storage, sets field `verb` on `update`, copies given user into local storage and calls Method `loadUpdateField()`.The variable `creatingUserCurrently`is set on `true`. This value will be changed when local storrage is deleted by `emptyCRUDStorage` or the request is sended by `sendUserCRUD`.
 
 ### deleteuser
 `deleteUser(i)`
-tbd
+
+|Parameters||
+|i|index of corresponding element in the array `targetList`|
+
+deletes local storage, copies given element from the array 'userList' and passes request to backend. Note, that this implies a call of the method `sendAjax`.
 
 ### sendTargetCRUD
 `sendTargetCRUD()`
-tbd
+
+creates target object form the user input in the target update window and the local storage, where the map and the coordinates of the target are saved. In the case the verb is `update`, the corresponding element is deleted form `targetList`. Afterwards the request is passed by calling `sendAjax`. 
 
 ### createMap
 `createMap()`
-tbd
+deletes local storage, sets field `verb` on `create` and calls Method `loadMapUpdateWindow()`.
 
 ### updatemap
 `updateMap(i)`
-tbd
+
+Parameters||
+|i|index of corresponding element in the array `mapList`|
+
+deletes local storage, sets field `verb` on `update`, copies given map into local storage and calls method `loadMapUpdateWindow()`.
 
 ### deletemap
 `deleteMap(i)`
-tbd
 
-### sendMapCRUD
-`sendMapCRUD()`
-tbd
+|Parameters||
+|i|index of corresponding element in the array `mapList`|
+
+deletes local storage, copies given element from the array 'mapList' and passes request to backend. Note, that this implies a call of the method `sendAjax`.
 
 ### sendUserCRUD
 `sendUserCRUD()`
-tbd
+
+creates user object form the user input in the update window. In the case the verb is `update`, the corresponding element is deleted form `userList`. Afterwards the request is passed by calling `sendAjax`. 
+
+### sendMapCRUD
+`sendMapCRUD()`
+
+creates map object form the user input in the map update window. In the case the verb is `update`, the corresponding element is deleted form `mapList`. Afterwards the request is passed by calling `sendAjax`. 
