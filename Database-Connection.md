@@ -4,12 +4,3 @@ This component of the project offers means to the backend to communicate with th
 The database connection is implemted in the scripting language PHP (PHP: Hypertext Preprocessor). This decision was made because of PHP's strong support for SQL databases.
 
 The access to the MySQL-database is done via prepared statements. In this way, SQL-Injections can be avoided and a increase of processing speed can be put into effect in the case an entity is requested many times. So Udvide-Webserver benefits form both a rise in security and performance. 
-
-# Use Cases
-## Create Target
-
-## Delete Target
-
-## Update Target Content
-
-## Change User Authorization Level
