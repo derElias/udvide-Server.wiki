@@ -42,7 +42,7 @@ Go to the projects root folder and execute
 
 A DDL
 
-open settings.php and look at line 17 and 18.
+open settings.php in your favourite text-editor and look at line 17 and 18.
 Edit the second parameters to match an access to the MYSQL Database set up earlier
 Example:
   `define('SQL_DB_SERVER', 'localhost');`
