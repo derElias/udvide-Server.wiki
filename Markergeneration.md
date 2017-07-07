@@ -1,3 +1,5 @@
+[go back to: storage](https://github.com/derElias/udvide-Server/wiki/storage)
+
 # How to use it?
 
 ## general usage
@@ -41,3 +43,5 @@ basically this way:
   3.3 draw it, fill it  
 4. load the logo
 5. convert to dataURI and call the callback method
+
+[<div align="right">go on to: colors](https://github.com/derElias/udvide-Server/wiki/colors.js)
