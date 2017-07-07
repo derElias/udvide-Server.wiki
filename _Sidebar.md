@@ -3,10 +3,11 @@ at University of Applied Sciences <br />
 Würzburg-Schweinfurt
 
 * [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
-* [Database](https://github.com/derElias/udvide-Server/wiki/Datamodel)
-  * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
-    * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
-    * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
+* Frontend
+   * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
+      * Content Management
+      * Communication to Backend
+   * Testcases
 * Backend
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
     * [Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
@@ -17,11 +18,10 @@ Würzburg-Schweinfurt
     * [target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
   * [Connection to Vuforia Webservice](https://github.com/derElias/udvide-Server/wiki/Class-access_vfc)
   * Testcases
-* Frontend
-   * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
-      * Content Management
-      * Communication to Backend
-   * Testcases
+* [Database](https://github.com/derElias/udvide-Server/wiki/Datamodel)
+  * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
+    * [Entity Relationship Model](https://github.com/derElias/udvide-Server/wiki/Datamodel#entity-relationship-model)
+    * [Description of Tables](https://github.com/derElias/udvide-Server/wiki/Datamodel#tables)
 * Known Bugs
 * [Requirements for Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
 * [Installation Guide](https://github.com/derElias/udvide-Server/wiki/Installation-Guide)
