@@ -18,7 +18,7 @@ Würzburg-Schweinfurt
   * [Connection to Vuforia Webservice](https://github.com/derElias/udvide-Server/wiki/Class-access_vfc)
   * Testcases
 * Frontend
-   * Webinterface
+   * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
       * Content Management
       * Communication to Backend
    * Testcases
