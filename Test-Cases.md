@@ -24,6 +24,7 @@ the assigned targets get displayed without the delete Button
 Editor View gets displayed  
 Only the logged in User gets displayed without update or delete Button  
 the assigned targets still get displayed with a working delete Button  
+[only works if targets are assigned](https://github.com/derElias/udvide-Server/wiki/Known-Bugs#loginfail-for-editor-if-no-target-is-assigned) 
   
 **Test:** creating a new user**creating a new user  
 **Steps:**   
