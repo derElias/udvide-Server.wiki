@@ -4,6 +4,7 @@ represents the local storage contains the most important methods necessary for m
 
 |Fields||
 |---|---|
+|resourcePackage|field used to store HTML files and other resources|
 |username|unique identifier of the logged-in user|
 |passHash|password of the logged-in user|
 |permissions|authorisation level defined by an integer value|
@@ -13,8 +14,8 @@ represents the local storage contains the most important methods necessary for m
 |targetList|array which includes all known targets|
 |image|field used for temporary storage|
 |map|unique identifier of a map object|
-|xPos|field use for temporary storage of the x-Coordinate of target on a map|
-|yPos|field use for temporary storage of the y-Coordinate of target on a map|
+|xPos|field used for temporary storage of the x-Coordinate of target on a map|
+|yPos|field used for temporary storage of the y-Coordinate of target on a map|
 |verb|temporary storage for the command of an Ajax-request|
 |updateSubject|temporary storage of the unique identifier for an Ajax request|
 |cretingUsserCurrently|temporary storage to avoid display error in the case of creating more than one user at the same time|
