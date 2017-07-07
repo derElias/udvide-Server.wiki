@@ -1,3 +1,5 @@
+[go back to: Target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
+
 # Summary
 `Map`  
 represents a Map with a JPG image and a name  
@@ -147,3 +149,5 @@ get the respective calculated Property
 |Returns||
 |---|---|
 |int|value|
+
+[<div align="right">go on to: Class-User](https://github.com/derElias/udvide-Server/wiki/Class-User)
