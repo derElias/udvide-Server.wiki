@@ -17,5 +17,5 @@ contains methods necessary for small appearance changes of the webpage.
 ### markerPreviewFile()
 lets the user load up a JPG for a marker and displays and on webpage
 
-###markerGeneration()
+### markerGeneration()
 generates a marker and displays it to the webpage
