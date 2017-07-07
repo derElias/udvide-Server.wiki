@@ -1,4 +1,5 @@
 # Summary 
+this javascript file contains all methods used for loading contend into the webpage or printing objects in the form of lists
 
 # Methods
 
