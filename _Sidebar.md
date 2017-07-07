@@ -19,7 +19,13 @@ Würzburg-Schweinfurt
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
     * [Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
     * [dbaccessPDOUdv](https://github.com/derElias/udvide-Server/wiki/Class-dbaccessPDOUdv)
-    * [Target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
+  * Core Application
+    * [Udvide-Entity](https://github.com/derElias/udvide-Server/wiki/abstract-class-Udvide-Entity)
+      * [Udvide](https://github.com/derElias/udvide-Server/wiki/abstract-class-Udvide)
+        * [Target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
+        * [Map](https://github.com/derElias/udvide-Server/wiki/Class-Map)
+        * [User](https://github.com/derElias/udvide-Server/wiki/Class-User)
+      * [Editor](https://github.com/derElias/udvide-Server/wiki/Class-Editor)
   * [Testcases BlackBox Tests](https://github.com/derElias/udvide-Server/wiki/udvide-AJAX-style-BlackBox-tests)
   * Unit Tests(?)
 * Database
