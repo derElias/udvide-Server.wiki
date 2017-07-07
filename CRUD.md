@@ -31,11 +31,11 @@ This file includes all functions necessary for communication about creating, upd
 |callbackMethod|function, which is called when the state of the request changes|
 
 This method represents the general gateway to the backend. Most changes done by the user and saved in the local storrage is communicated to the backend through this method.<br />
-   * prepares HTTP-Request by combining the given parameters
+It prepares HTTP-Request by combining the given parameters and sends it to the file ajax.php. The callbackMethod may be used to check the success of the communication or proccess requested information.<br />
    * in case of the verb `readAll`object parameter is ignored
    * in case of the verb `update` the global variable `updateSubject` is read from the local storrage and added
-   * sends HTTP-Request to the file ajax.php 
-   * callbackMethod may be used to check the success of the communication or proccess requested information
+
+
 
 ### createEntry
 `createEntry()`
