@@ -1,3 +1,5 @@
+[go back to: Map](https://github.com/derElias/udvide-Server/wiki/Class-Map)
+
 # Summary
 
 Class representing each administrative / editorial User of the System  
@@ -27,3 +29,5 @@ logs in the user, restricting his access to his permissions via `$isLoggedIn` an
 
 ## Other
 Create, Read, Update, Delete is implemented analog to Udvide and Udvide_Entry
+
+[<div align="right">go on to: Editor](https://github.com/derElias/udvide-Server/wiki/Class-Editor)
