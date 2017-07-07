@@ -14,7 +14,7 @@ tbd
 
 ### prepareExecuteFetchStatement
 `prepareExecuteFetchStatement(string $preparesql, $executesql = null)`  
-creates Prepared Statement and fetches the result rows associativly.
+creates Prepared Statement and fetches the result rows associativly. Returns `false` if the result is empty.
 
 |Parameters||
 |---|---|
