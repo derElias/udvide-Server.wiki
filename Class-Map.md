@@ -4,8 +4,8 @@ tbd
 
 |Private Fields||
 |---|---|
-|[name](#name)|tbd|
-|[image](#image)|tbd|
+|[name](#name)|unique identifier of a map object|
+|[image](#image)|JPG of the Maker|
 
 |public methods||
 |---|---|
