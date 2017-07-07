@@ -8,7 +8,7 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 # Welcome to the Udvide Webserver Wiki
 
 This repository is for webdevelopers who want to go on with the work on the Udvide augmented reality project. You can find here technoligical details which describe how the webclient was implemented. Through this webclient an administrator who is responsible for all objects in a building is able to create, update and delete all objects and associated markers. Furthermore you can get a overview of the used database, the datamodel and the serverarchitecture. 
-For a documentation how this project is organized please have a look at the Udvide Organisation Wiki. A more technical documentation of the mobile udvide client you can find in the corresponding wiki.
+For a documentation how this project is organized please have a look at the [Udvide Organisation Wiki](https://github.com/derElias/udvide-Organisation/wiki). A more technical documentation of the mobile udvide client you can find in the corresponding wiki [Udvide Client Wiki](https://github.com/derElias/udvide-Client/wiki).
 
 Udvide is a object information system which represents a modern augmented reality application. It is currently developed as a programming project at University of Applied Science Würzburg-Schweinfurt. Via Udvide users are able to get informations to objects in their sorrounding field using their Android smartphones. <br />
 The scope of application includes services in public institutions, office buildings, museums and exhibitions.  
