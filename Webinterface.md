@@ -24,3 +24,7 @@ please note the [sizelimit 2MB](https://github.com/derElias/udvide-Server/wiki/K
 3. when the user clicks the save button, the function [sendMapCRUD()](https://github.com/derElias/udvide-Server/wiki/CRUD#sendmapcrud) is called and he returns to the Map View
 
 ## assigning a target to a editor  
+1. click the editor you want to assign a target to. The already assigned targets should be highlighted now.  
+2. click on the target you want to assign to the editor. The target will be assigned as indicated by being also highlighted.  
+3. click on another user or the same user. The highlighting will disappear  
+every click on a target or a user calls [clickedEntry(i, subject, entrytype)](https://github.com/derElias/udvide-Server/wiki/CRUD#clickedentry)
