@@ -1,9 +1,10 @@
 # Summary
-`Udvide`  
-abstract class. extends udvide_entity and implements Json_Serializable  
+`udvide_entity`  
+abstract class
 
-Represents the main actors from the CMS: targets, users, maps  
-Objects inheriting from this will be [Serializable](#jsonSerialize), and can be constructed [from a JSON string](#fromjson), an [Associative Array](#fromarray) or be [loaded from a Database](#fromdb) by calling their magic methods [__get]() and [__set]() via the method [set()]() from [udvide_entity]()
+Represents the all actors from the CMS: Udvide and Connection classes like Editor  
+
+Instances of this class can be initialized by calling their magic methods [__get]() and [__set]() via the method [set()]()
 
 |public methods|||
 |---|---|---|
