@@ -60,9 +60,9 @@ You can fill the System with a sample DataSet by sending a GET request to localh
 e.g. using a browser and navigating there.
 This DataSet seta up the following users (passwords):
 
-    root (plzHackMe),
-    BBT/Admin (iAmBad),
-    BBT/Editor (iAmBad)
+  - root (plzHackMe),
+  - BBT/Admin (iAmBad),
+  - BBT/Editor (iAmBad)
 
 To run the Black Box Tests BBT/Admin and BBT/Editor are required
 root is basically required for anything.
@@ -77,9 +77,10 @@ if you see a login mask you are good.
 14. First steps
 The first thing you should do, if you set up using setup.php, is changing the password for the root account.
 To do this,
-  14.1. log in using 'root' as username and 'plzHackMe' as password, 
-  14.2. click on the "[root] root" user (yourself)
-  14.3. type in a new password in the "password" field
-  14.4. click the little save icon
+
+  - log in using 'root' as username and 'plzHackMe' as password, 
+  - click on the "[root] root" user (yourself)
+  - type in a new password in the "password" field
+  - click the little save icon
 
 15. refresh the site and login with your new credentials.
