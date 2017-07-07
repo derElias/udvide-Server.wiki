@@ -1,3 +1,5 @@
+[go back to: CRUD](https://github.com/derElias/udvide-Server/wiki/CRUD)
+
 # Summary 
 this javascript file contains all methods used for loading contend into the webpage or printing objects in the form of lists
 
@@ -43,3 +45,5 @@ replaces contend with selectMap.html and calls printMapOptions()
 displays debugging message in the developer console  
 ### switchView()  
 changes view by calling corresponding load method  
+
+[<div align="right">go on to storage](https://github.com/derElias/udvide-Server/wiki/storage)
