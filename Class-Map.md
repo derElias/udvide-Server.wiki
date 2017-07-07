@@ -1,184 +1,149 @@
 # Summary
 `Map`  
-tbd
+represents a Map with a JPG image and a name  
+"permanent storage": SQL Database + VWS
 
 |Private Fields||
 |---|---|
 |[name](#name)|unique identifier of a map object|
-|[image](#image)|JPG of the Maker|
+|[image](#image)|GD Resource|
 
 |public methods||
 |---|---|
-|[read()](#read)|tbd|
-|[readAll()](#readall)|tbd|
-|[create()](#create)|tbd|
-|[update(string $subject = null)](#update)|tbd|
-|[delete()](#delete)|tbd|
-|[__set(string $name, $value)](#set)|tbd|
-|[__get(string $name)](#get)|tbd|
-|[setName(string $name = null)](#setname)|tbd|
-|[setImage($image = null)](#setimage)|tbd|
-|[getName()](#getname)|tbd|
-|[getImage()](#getimage)|tbd|
-|[getImageAsRawJpg()](#getimageasrawjpg)|tbd|
-|[getImageAsBase64Jpg()](#getimageasbase64jpg)|tbd|
-|[getImageAsDataUrlJpg()](#getimageasdataurljpg)|tbd|
-|[getHeight()](#getheight)|tbd|
-|[getWidth()](#getwidth)|tbd|
+|[read()](#read)|fills instance with database values|
+|[readAll()](#readall)|returns assoc. array of all Maps|
+|[create()](#create)|sends the data to permanent storage (DB + VWS)|
+|[update(string $subject = null)](#update)|updates the permanent storage|
+|[delete()](#delete)|marks the data as deleted|
+|[__set(string $name, $value)](#set)|magic method redirect access to setters|
+|[__get(string $name)](#get)|magic method redirect access to getters|
+|[setName(string $name = null)](#setname)|fluent setter|
+|[setImage($image = null)](#setimage)|fluent setter|
+|[getName()](#getter)|getter|
+|[getImage()](#getter)|getter|
+|[getImageAsRawJpg()](#getterWithTypeConversion)|getter with type conversion|
+|[getImageAsBase64Jpg()](#getterWithTypeConversion)|getter with type conversion|
+|[getImageAsDataUrlJpg()](#getterWithTypeConversion)|getter with type conversion|
+|[getHeight()](#propertyGetter)|get property|
+|[getWidth()](#propertyGetter)|get property|
 
 # Private Fields
 ### name
 `$name`
-tbd
+string name; identifier for each instance
 
 ### image
 `$image`
-tbd
+a GD resource; stores map image
 
 # Public Methods
 
 ### read
 `read()`
-tbd 
-
-|Parameters||
-|---|---|
-|tbd|tbd|
+sync from permanent Storage based on Identifier
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|map|this|
 
 ### readall
-`readall`
-tbd
+`static readAll()`
+returns an associative array of all Maps
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|Array|assoc. Array|
 
 ### create
 `create()`
-tbd
+create permanent Storage dataset from instance
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|map|$this|
 
 ### update
 `update(string $subject = null)`
-tbd
+sync permanent Storage from instance
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|string|subject representing the dataset to overwrite/supplement|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|map|$this|
 
 ### delete
 `delete()`
-tbd
+marks all permanent stored Data as Deleted
 
 ### set
 `__set(string $name, $value)`
-tbd
+magic method redirects field access to setter
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|string|$name|
+|mixed|$value|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|map|$this|
 
 ### get
 `__get(string $name)`
-tbd
+magic method redirects field access to setter
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|string|$name|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|mixed|value of field|
 
 ### setName
 `setName(string $name = null)`
-tbd
+fluent setter for name
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|string|name to be set|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|map|$this|
 
 ### setImage
 `setImage($image = null)`
-tbd
+fluent Setter for Image
+Accepts GD Resource, JPG string, base64 JPG string and DataURI encoded JPG string
 
 |Parameters||
 |---|---|
-|tbd|tbd|
+|resource/string|image to be set|
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|map|$this|
 
-### getName
-`getName()`
-tbd
+### getter
+usual Getter for Name and Image
 
-|Returns||
-|---|---|
-|tbd|tbd|
-
-### getImage
-`getImage()`
-tbd
+### getterWithTypeConversion
+`ImageAsRawJpg()`, `getImageAsBase64Jpg()`, ´getImageAsDataUrlJpg()´
+get the respective Property in the respective Format
 
 |Returns||
 |---|---|
-|tbd|tbd|
+|string|image conversion|
 
-### getImageAsRawJpg
-`getImageAsRawJpg()` 
-tbd
-
-|Returns||
-|---|---|
-|tbd|tbd|
-
-### getImageAsBase64Jpg
-`getImageAsBase64Jpg()`
-tbd
+### propertyGetter
+`getHeight()`,`getWidth()`
+get the respective calculated Property  
+(height and width of $this->image)
 
 |Returns||
 |---|---|
-|tbd|tbd|
-
-### getImageAsDataUrlJpg
-´getImageAsDataUrlJpg()´
-tbd
-
-|Returns||
-|---|---|
-|tbd|tbd|
-
-### getHeight
-`getHeight()`
-tbd
-
-|Returns||
-|---|---|
-|tbd|tbd|
-
-### getWidth
-`getWidth()`
-tbd
-
-
+|int|value|
