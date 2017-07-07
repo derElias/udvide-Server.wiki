@@ -51,3 +51,7 @@ A target object is the internal representation of the target which is used to id
 |[getWidth()](#getwidth)|getter for marker width int|
 |[getName()](#getname)|getter for name string|
 |[isActive()](#isactive)|getter for activeflag boolean|
+
+### vwGenerated
+
+These Values are included in Reads, but not used yet
