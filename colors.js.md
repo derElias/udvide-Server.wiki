@@ -23,4 +23,4 @@ There is a sample method in colors.js It will create a color between white, red,
 it calculates a line between a color and the previous and selects a random point on it, then uses this with the next color to get the next value.
 lines are calculated using vector addition and subtraction
 
-[go back to: Test-Cases](https://github.com/derElias/udvide-Server/wiki/Test-Cases)
+[<div align="right">go back to: Test-Cases](https://github.com/derElias/udvide-Server/wiki/Test-Cases)
