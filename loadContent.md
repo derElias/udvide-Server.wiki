@@ -19,12 +19,15 @@
 |loadMapUpdateWindow()|replaces content with createMap.html|
 |closeUpdateWindow()|loads recent content|
 |loadMapTable()|replaces content with mapTableTempl.html|
-|loadMapSelect()|replaces contetn with selectMap.html and calls printMapOptions()|
+|loadMapSelect()|replaces contetnd with selectMap.html and calls printMapOptions()|
 |testSuccessful()|displays debugging message in the developer console|
 |switchView()|changes view by calling corresponding load method|
 
-# Methoddescription
+# Important Methods  
 
+
+#### loadMapSelect()  
+replaces contetnd with selectMap.html and calls printMapOptions()
 
 
 
