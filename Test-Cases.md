@@ -151,3 +151,14 @@ When logged out or when the page is reloaded and the user logged in again, the c
 The select window closes and the map is shown in the updatewindow of the target.  With the position of the marker indicatet by a red dot
 **Observation**
 The select window closes and the map is shown in the updatewindow of the target.  But the red dot which indicates the position [scales with the size of the image](https://github.com/derElias/udvide-Server/wiki/Known-Bugs#position-indication-on-maps-scales-with-size-of-image)
+  
+**Test:** assigning targets to Editors  
+**Steps:**   
+1.) login  
+2.) click the Editor you want to assign a target  
+3.) click on the target you want to assign to him or unassign form him  
+4.) ckick on another user or the same user  
+5.) login as the editor  
+**Expected Result:**     
+The Editor is now assigned to the target and able to see it in the editor view  
+**Observation**  
