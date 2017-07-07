@@ -7,4 +7,4 @@ The database connection is implemted in the scripting language PHP (PHP: Hyperte
 
 The access to the MySQL-database is done via prepared statements. In this way, SQL-Injections can be avoided and a increase of processing speed can be put into effect in the case an entity is requested many times. So Udvide-Webserver benefits form both a rise in security and performance. 
 
-[<div align="right">Class-Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
+[<div align="right">go on to: Class-Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
