@@ -12,3 +12,5 @@ For a documentation how this project is organized please have a look at the Udvi
 
 Udvide is a object information system which represents a modern augmented reality application. It is currently developed as a programming project at University of Applied Science Würzburg-Schweinfurt. Via Udvide users are able to get informations to objects in their sorrounding field using their Android smartphones. <br />
 The scope of application includes services in public institutions, office buildings, museums and exhibitions.  
+
+[<div align="right">Go To: Requirements For Development](https://github.com/derElias/udvide-Server/wiki/Requirements-for-Development)
