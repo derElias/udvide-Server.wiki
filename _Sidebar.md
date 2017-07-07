@@ -7,8 +7,10 @@ Würzburg-Schweinfurt
    * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
       * Content Management
          * JavaScript
+            * main
             * CRUD
             * loadContent
+            * storage
    * Testcases
 * Backend
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
