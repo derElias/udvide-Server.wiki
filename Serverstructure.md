@@ -12,4 +12,4 @@ The Udvide Webinterface ist provided by the apache webserver to the clientbrowse
 
 ![server structure](https://github.com/derElias/udvide-Server/blob/master/ServerStructure.png)
 
-[<div align="right">Webinterface](ttps://github.com/derElias/udvide-Server/wiki/Webinterface)
+[<div align="right">Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
