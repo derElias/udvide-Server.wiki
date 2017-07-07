@@ -1,12 +1,12 @@
 # Summary
-represents the local 
+represents the local storage contains the most important methods necessary for managing it
 
 
 |Fields||
 |---|---|
 |username|unique identifier of the logged-in user|
 |passHash|password of the logged-in user|
-|permissions|authorization level defined by an integer value|
+|permissions|authorisation level defined by an integer value|
 |view|current window defined by an integer value|
 |userList|array which includes all known users|
 |mapList|array which includes all known maps|
@@ -17,10 +17,10 @@ represents the local
 |yPos|field use for temporary storage of the y-Coordinate of target on a map|
 |verb|temporary storage for the command of an Ajax-request|
 |updateSubject|temporary storage of the unique identifier for an Ajax request|
-|cretingUsserCurrently|temporary storage to avoid dislay error in the case of creating more than one user at the same time|
-|subjectPermissions|temporary storage of user authorization|
+|cretingUsserCurrently|temporary storage to avoid display error in the case of creating more than one user at the same time|
+|subjectPermissions|temporary storage of user authorisation|
 |subjectType|temporary storage for user-target-relation|
-|initial|temporary storage for the first reading process of incomming data|
+|initial|temporary storage for the first reading process of incoming data|
 |tempTarget|temporary storage for a target object|
 |tempUser|temporary storage for an user object|
 |tempMap|temporary storage for a map object|
