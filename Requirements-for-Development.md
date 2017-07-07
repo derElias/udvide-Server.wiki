@@ -1,3 +1,5 @@
+[go back: to welcome page](https://github.com/derElias/udvide-Organisation/wiki)
+
 To beeing part of the Udvide development a programmer should have previous knowledge in the following technologies:
 
 ### 1. PHP at an advanced level <br />
@@ -19,3 +21,4 @@ Developers should be able to define classes and initialize attributes.
 ### 5. SQL at a beginner level <br />
 The datastructures are defined in Structured Query Language. <br />
 Developers should be able to define tables and understand an entity relationship model. He should use primary and foreign keys and is able to use constraints.
+
