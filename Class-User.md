@@ -6,6 +6,7 @@ putting great effort to prevent permission leverage
 |Private static||
 |---|---|
 |[loggedInUser](#loggenInUser)|user|
+
 Stores the Logged in User;  
 All Actions will be done with his permissions
 
