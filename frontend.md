@@ -1,3 +1,5 @@
+[go back to: Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
+
 # Summary
 contains methods necessary for small appearance changes of the webpage.
 
