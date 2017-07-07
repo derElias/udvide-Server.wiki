@@ -27,12 +27,15 @@ This file includes all functions necessary for communication about creating, upd
 |---|---|
 |object|currently changed object, which shall be passed|
 |subject|type of the corresponding object|
-|verb|concrete Command to the backend: "create", "update", "delete"|
+|verb|concrete Command to the backend: "create", "read", "readAll", "update", "delete"|
 |callbackMethod|function, which is called when the state of the request changes|
 
 This method represents the general gateway to the backend. Most changes done by the user and saved in the local storrage is communicated to the backend through this method.<br />
-   * prepares HTTP-Request
-   *
+   * prepares HTTP-Request by combining the given parameters
+   * in case of the verb `readAll`object parameter is ignored
+   * in case of the verb `update` the global variable `updateSubject` is read from the local storrage and added
+   * sends HTTP-Request to the file ajax.php 
+   * callbackMethod may be used to check the success of the communication or proccess requested information
 
 ### createEntry
 `createEntry()`
