@@ -27,20 +27,21 @@ For easier maintenance follow [these instructions](https://docs.phpmyadmin.net/e
 7. Change Directory to Apache2 Webapplication Folder <br />
 `cd /var/www/html`
 
-7. clone Udivde Server Repository <br />
+8. clone Udivde Server Repository <br />
 `git clone https://github.com/derElias/udvide-Server.git` <br />
 
-8. Install composer <br />
+9. Install composer <br />
 [follow the instructions on this page: getcomposer.org](https://getcomposer.org/doc/00-intro.md)
 udvide will work with either a local or a global install
 
-9. Use Composer to install all dependencies <br />
+10. Use Composer to install all dependencies <br />
 Go to the projects root folder and execute
 `composer install`
 
-10. Database setup:
+11. Database setup:
 
 A DDL
+
 open settings.php and look at line 17 and 18.
 Edit the second parameters to match an access to the MYSQL Database set up earlier
 Example:
@@ -52,6 +53,7 @@ Example:
 Do not change CHARSET or DB_NAME if you do not know what you are doing
 
 B DML
+
 You can fill the System with a sample DataSet by sending a GET request to localhost/setup.php
 e.g. using a browser and navigating there.
 This DataSet seta up the following users (passwords):
