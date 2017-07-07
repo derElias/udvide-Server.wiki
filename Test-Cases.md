@@ -17,56 +17,55 @@
 2.) type in a valid password for a administrator
 **Expected Result:**  Main View gets displayed
 **Observation:** Main View gets displayed
-
-**Test:** right password login for editor
-1.) type in a valid username for a editor
-2.) type in a valid password for a editor
+**Test:** right password login for editor  
+1.) type in a valid username for a editor  
+2.) type in a valid password for a editor  
+**Expected Result:**    
+Editor View gets displayed  
+Only the logged in User gets displayed without update or delete Button  
+the assigned targets get displayed without the delete Button  
+**Observation:**   
+Editor View gets displayed  
+Only the logged in User gets displayed without update or delete Button  
+the assigned targets still get displayed with a working delete Button  
+  
+**Test:** creating a new user**creating a new user  
+1.) login as a admin  
+2.) click on the plus symbol over the list of users  
+3.) fill out the fields of the now shown updatefield  
+4.) click the save button  
 **Expected Result:**  
-Editor View gets displayed
-Only the logged in User gets displayed without update or delete Button
-the assigned targets get displayed without the delete Button
-**Observation:** 
-Editor View gets displayed
-Only the logged in User gets displayed without update or delete Button
-the assigned targets still get displayed with a working delete Button
-
-**Test:** creating a new user**creating a new user
-1.) login as a admin
-2.) click on the plus symbol over the list of users
-3.) fill out the fields of the now shown updatefield
-4.) click the save button
-**Expected Result:**  
-The updatefield closes and the new user is displayed at the top of the list of users.
+The updatefield closes and the new user is displayed at the top of the list of users.  
 When logged out or when the page is reloaded and the user logged in again, the created user is still displayed at the top of the list.
 
 
-**Test:** updating a user**updating a user
-1.) login as a admin
-2.) click on the update symbol of one of the users in the List
-3.) fill out the fields of the now shown updatefield
-4.) click the save button
-**Expected Result:**  
-The updatefield closes and the new user is displayed at the top of the list of users
-the old user disappears from the list of users.
-When logged out or when the page is reloaded and the user logged in again, the created user is still displayed at the top of the list.
+**Test:** updating a user**updating a user  
+1.) login as a admin  
+2.) click on the update symbol of one of the users in the List  
+3.) fill out the fields of the now shown updatefield  
+4.) click the save button  
+**Expected Result:**    
+The updatefield closes and the new user is displayed at the top of the list of users  
+the old user disappears from the list of users.  
+When logged out or when the page is reloaded and the user logged in again, the created user is still displayed at the top of the list.  
 
 **Test:** creating a new map  
-1.) login as a admin  
+1.) login as a admin   
 2.) click on "Switch to Map-View"  
 3.) click on the plus symbol over the list of maps  
-4.) fill out the fields in the now shown updatewindow  
+4.) fill out the fields in the now shown updatewindow   
 5.) click the save button  
-**Expected Result:**  
+**Expected Result:**   
 The updatewindow closes and the new map is displayed at the top of the list of maps.  
 When logged out or when the page is reloaded and the user logged in again, the created map is still displayed at the top of the list.  
 
 
-**Test:** updating a map
+**Test:** updating a map  
 1.) login as a admin  
 2.) click on "Switch to Map-View"  
 3.) click on one of the update symbols of one of the maps  
 4.) fill out the fields in the now shown updatewindow  
-5.) click the save button  
+5.) click the save button   
 **Expected Result:**  
 The updatewindow closes and the new map is displayed at the top of the list of maps.  
 When logged out or when the page is reloaded and the user logged in again, the created map is still displayed at the top of the list. 
@@ -77,18 +76,18 @@ When logged out or when the page is reloaded and the user logged in again, the c
 3.) click on der button with the markersymbol to generate a marker  
 4.) click on the recktangle under the marker to select a map
 5.) fill out the rest of the input fields
-6.) click on the save button
-**Expected Result:**  
-The updatewindow closes and the new target is displayed at the top of the list of targets.  
-When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the top of the list. 
-
-**Test:** updating a target as a admin  
-1.) login as a admin  
-2.) click on the update symbol of one of the targets in the list  
-3.) click on der button with the markersymbol to generate a marker   
-4.) click on the rectangle under the marker to select a map  
-5.) fill out the rest of the input fields  
 6.) click on the save button  
-**Expected Result:**  
+**Expected Result:**   
+The updatewindow closes and the new target is displayed at the top of the list of targets.  
+When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the top of the list.   
+  
+**Test:** updating a target as a admin   
+1.) login as a admin   
+2.) click on the update symbol of one of the targets in the list   
+3.) click on der button with the markersymbol to generate a marker    
+4.) click on the rectangle under the marker to select a map   
+5.) fill out the rest of the input fields   
+6.) click on the save button   
+**Expected Result:**   
 The updatewindow closes and the new target is displayed at the top of the list of targets.   
-When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the top of the list.  
+When logged out or when the page is reloaded and the user logged in again, the created target is still displayed at the   top of the list.  
