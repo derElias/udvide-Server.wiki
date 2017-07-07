@@ -2,12 +2,70 @@
 **Steps:** Steps to reproduce   
 1.)    
 2.)   
-**Times to repeat:** How many times   
 **Expected Result:**  What should happen   
-**Observation:**  What actually happens   
+**Observation:**  What actually happens  
 
-**creating a new user**
 
-**updating a user**
+**Test:** wrong password login 
+1.) type in a valid username
+2.) type in a invalid password
+**Expected Result:**  "Login Fehlgeschlagen!!!" gets displayed  
+**Observation:** "Login Fehlgeschlagen!!!" gets displayed
 
-**creating a new map**
+**Test:** right password login for admin
+1.) type in a valid username for a administrator
+2.) type in a valid password for a administrator
+**Expected Result:**  Main View gets displayed
+**Observation:** Main View gets displayed
+
+**Test:** right password login for editor
+1.) type in a valid username for a editor
+2.) type in a valid password for a editor
+**Expected Result:**  
+Editor View gets displayed
+Only the logged in User gets displayed without update or delete Button
+the assigned targets get displayed without the delete Button
+**Observation:** 
+Editor View gets displayed
+Only the logged in User gets displayed without update or delete Button
+the assigned targets still get displayed with a working delete Button
+
+**Test:** creating a new user**creating a new user
+1.) login as a admin
+2.) click on the plus symbol over the list of users
+3.) fill out the fields of the now shown updatefield
+4.) click the save button
+**Expected Result:**  
+The updatefield closes and the new user is displayed at the top of the list of users.
+When logged out or when the page is reloaded and the user logged in again, the created user is still displayed at the top of the list.
+
+
+**Test:** updating a user**updating a user
+1.) login as a admin
+2.) click on the update symbol of one of the users in the List
+3.) fill out the fields of the now shown updatefield
+4.) click the save button
+**Expected Result:**  
+The updatefield closes and the new user is displayed at the top of the list of users
+the old user disappears from the list of users.
+When logged out or when the page is reloaded and the user logged in again, the created user is still displayed at the top of the list.
+
+**Test:** creating a new map
+1.) login as a admin
+2.) click on "Switch to Map-View"
+3.) click on the plus symbol over the list of maps
+4.) fill out the fields in the now shown updatewindow
+5.) click the save button
+**Expected Result:**  
+The updatewindow closes and the new map is displayed at the top of the list of maps.
+When logged out or when the page is reloaded and the user logged in again, the created map is still displayed at the top of the list.
+
+
+**Test:** updating a map
+1.) login as a admin
+
+**Test:** creating a new target as a admin
+1.) login as a admin
+
+**Test:** updating a target as a admin
+1.) login as a admin
