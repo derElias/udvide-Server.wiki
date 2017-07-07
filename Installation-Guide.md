@@ -37,6 +37,8 @@ udvide will work with either a local or a global install
 10. Use Composer to install all dependencies <br />
 Go to the projects root folder and execute
 `composer install`
+or respectively
+`php composer.phar install`
 
 11. Database setup:
 
