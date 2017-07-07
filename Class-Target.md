@@ -1,51 +1,53 @@
 # Summary
-A target object is the internal representation of the marker which is used to identify a specific object in the real world. 
+A target object is the internal representation of the target which is used to identify a specific object in the real world. 
 
 |Private Fields|SQL Values|
 |---|---|
 |[deleted](#deleted)|defines whether the marker is scannable or not|
 |[owner](#owner)|the user who is responsible for the object|
-|[content](#content)|the information object which is faded in|
+|[content](#content)|the field for the AR-content|
 |[xPos](#xPos)|value of the abscissa|
 |[yPos](#yPos)|value of the Y-coordinate|
 |[map](#map)|map of the floor on which the marker is located|
-
-|Private Fields|Shared Values|
-|---|---|
+||**Shared Values**|
 |[vw_id](#vw_id)|identification number which is used by vuforia webservice|
 |[image](#image)|an image of the marker|
 |[name](#name)|the title of the object|
-
-|Private Fields|Vuforia Webservice|
-|---|---|
+||**Vuforia Webservice**|
 |[active](#active)|defines is a correspondable request will be answered from vuforia|
+||**VWS generated**|
+|[vwgen_upload_date](#vwgenerated)|The "YYYY-MM-DD" formated Uploaddate|
+|[vwgen_tracking_rating](#vwgenerated)|0-5 5 best rating|
+|[vwgen_total_recos](#vwgenerated)|sum of all recognitions - might be higher than actual reach|
+|[vwgen_current_month_recos](#vwgenerated)|recognitions this month - for statistics|
+|[vwgen_previous_month_recos](#vwgenerated)|recognitions last month - for statistics|
 
 |Public Methods||
 |---|---|
 |[__construct()](#construct)|Constructor|
-|[read()](#read)|reads specified fields|
-|[readAll()](#readall)|reads all fields of the target object|
+|[read()](#read)|reads the entity from Datasources (req. username to be set)|
+|[readAll()](#readall)|reads all targets from all DataSources|
 |[create()](#create)|creates a new target|
-|[update(string $subject = null)](#update)|overwrites the obsolete target object with the given one|
+|[update(string $subject = null)](#update)|overwrites set values of given subject with current values|
 |[delete()](#delete)|don't show this marker anymore|
-|[__set(string $name, $value)](#set)|setter for a given field|
-|[__get(string $name)](#get)|getter for a given field|
+|[__set(string $name, $value)](#set)|magic method redirect access to setters|
+|[__get(string $name)](#get)|magic method redirect access to getters|
 |[setXPos(int $xPos = null)](#setxpos)|setter for X-coordinate|
 |[setYPos(int $yPos = null)](#setypos)|setter for Y-coordinate|
 |[setMap(string $map = null)](#setMap)|setter for map field|
-|[setImage($image = null)](#setimage)|setter for image field|
+|[setImage($image = null)](#setimage)|setter for marker image as GD-resource, JPG-string or dataURI|
 |[setName(string $name = null)](#setname)|setter for name field|
-|[setActive(bool $active = null)](#setactive)|tbd|
-|[getOwner()](#getowner)|getter for owner field|
-|[getContent()](#getcontent)|getter for content field|
-|[getXPos()](#getxpos)|getter for X-coordinate|
-|[getYPos()](#getypos)|getter for Y-coordinate|
-|[getMap()](#getmap)|getter for map field|
-|[getImage()](#getimage)|getter for image field|
-|[getImageAsRawJpg()](#getimageasrawjpg)|getter for image field with a return value as raw file|
-|[getImageAsBase64Jpg()](#getimageasbase64jpg)|getter for image field with a return value as a 64base coded JPG file|
-|[getImageAsDataUrlJpg()](#getimageasdataurljpg)|return image url-coded|
-|[getHeight()](#getheight)|getter for height field|
-|[getWidth()](#getwidth)|getter for width field|
-|[getName()](#getname)|getter for name|
-|[isActive()](#isactive)|getter for active field|
+|[setActive(bool $active = null)](#setactive)|(de-)activate marker recognition|
+|[getOwner()](#getowner)|getter for owner string|
+|[getContent()](#getcontent)|getter for content string|
+|[getXPos()](#getxpos)|getter for X-coordinate int|
+|[getYPos()](#getypos)|getter for Y-coordinate int|
+|[getMap()](#getmap)|getter for map string|
+|[getImage()](#getimage)|getter for image resource|
+|[getImageAsRawJpg()](#getimageasrawjpg)|getter for image field as raw JPG string|
+|[getImageAsBase64Jpg()](#getimageasbase64jpg)|getter for image field as base64 encoded JPG string|
+|[getImageAsDataUrlJpg()](#getimageasdataurljpg)|return image url-encoded|
+|[getHeight()](#getheight)|getter for marker height int|
+|[getWidth()](#getwidth)|getter for marker width int|
+|[getName()](#getname)|getter for name string|
+|[isActive()](#isactive)|getter for activeflag boolean|
