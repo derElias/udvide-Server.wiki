@@ -58,7 +58,7 @@ deletes local storage, copies given element from the array 'targetList' and pass
 ### createUser
 `createUser()` 
 checks, if a user is already created or updated presently. In this case the creation form is closed. Afterwards the local storage is deleted a another form is opened. 
-Futhermore the method sets field `verb` on `create` and calls Method `loadUpdateField()`.
+Futhermore the method sets field `verb` on `create` and calls Method `loadUpdateField()`. The variable `creatingUserCurrently`is set on `true`. This value will be changed when local storrage is deleted by `emptyCRUDStorage`sendUserCRUD` or the request is sended by `.
 
 ### updateTarget
 `updateTarget(i)`
