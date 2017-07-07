@@ -1,5 +1,4 @@
 # Summary
-`target`  
 A target object is the internal representation of the marker which is used to identify a specific object in the real world. 
 
 |Private Fields|SQL Values|
