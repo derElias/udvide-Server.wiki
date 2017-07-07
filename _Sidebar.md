@@ -6,6 +6,7 @@ Würzburg-Schweinfurt
 * Frontend
    * [Webinterface](https://github.com/derElias/udvide-Server/wiki/Webinterface)
       * Content Management
+         * JavaScript
       * Communication to Backend
    * Testcases
 * Backend
