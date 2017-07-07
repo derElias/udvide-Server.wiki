@@ -1,6 +1,6 @@
 # Entity Relationship Model
 
-![Entity Relationship Model](https://github.com/derElias/udvide-Server/blob/master/ERM2.png)
+![Entity Relationship Model](https://github.com/derElias/udvide-Organisation/blob/master/ERM4.png)
 
 # Tables
 The Udvide Database contains five tables:
