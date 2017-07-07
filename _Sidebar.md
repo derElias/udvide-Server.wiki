@@ -16,7 +16,7 @@ Würzburg-Schweinfurt
     * [Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
     * [dbaccessPDOUdv](https://github.com/derElias/udvide-Server/wiki/Class-dbaccessPDOUdv)
   * [Connection to Vuforia Webservice](https://github.com/derElias/udvide-Server/wiki/Class-access_vfc)
-  * [storage](https://github.com/derElias/udvide-Server/wiki/storage)
+  * [Markergeneration](https://github.com/derElias/udvide-Server/wiki/Markergeneration)
   * Testcases
 * [Database](https://github.com/derElias/udvide-Server/wiki/Datamodel)
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
