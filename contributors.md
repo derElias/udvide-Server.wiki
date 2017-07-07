@@ -1,4 +1,4 @@
-* Who did what:  
+### Who did what:  
 Everything realized in PHP including, but not limited by the database connector, the Vuforia API connector*, the core application, the AJAX API, the Plugin Support, the FHWS Plugin and the Udvide-mobile-API got written by me Simon Janssen if nothing else is explicitly noted, like HTTP_Response2 and the TMS Signature Builder, in a more local context.  
 
 *excluding the TMS signature builder; inspired by the Samples provided by Vuforia  
