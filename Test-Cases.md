@@ -6,11 +6,11 @@
 **Observation:**  What actually happens  
 
 
-**Test:** wrong password login 
-1.) type in a valid username
-2.) type in a invalid password
-**Expected Result:**  "Login Fehlgeschlagen!!!" gets displayed  
-**Observation:** "Login Fehlgeschlagen!!!" gets displayed
+**Test:** wrong password login  
+1.) type in a valid username  
+2.) type in a invalid password  
+**Expected Result:**  "Login Fehlgeschlagen!!!" gets displayed   
+**Observation:** "Login Fehlgeschlagen!!!" gets displayed  
 
 **Test:** right password login for admin
 1.) type in a valid username for a administrator
