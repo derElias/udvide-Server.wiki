@@ -18,4 +18,23 @@ represents the local
 |verb|temporary storage for the command of an Ajax-request|
 |updateSubject|temporary storage of the unique identifier for an Ajax request|
 |cretingUsserCurrently|temporary storage to avoid dislay error in the case of creating more than one user at the same time|
+|subjectPermissions|temporary storage of user authorization|
+|subjectType|temporary storage for user-target-relation|
+|initial|temporary storage for the first reading process of incomming data|
+|tempTarget|temporary storage for a target object|
+|tempUser|temporary storage for an user object|
+|tempMap|temporary storage for a map object|
 
+
+# Methods
+
+### initialRead
+
+
+
+sends first Ajax request
+
+
+|Parameters||
+|---|---|
+|||
