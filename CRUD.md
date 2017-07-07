@@ -3,19 +3,21 @@ This file includes all functions necessary for communication about creating, upd
 
 |Methods||
 |---|---|
-|[sendAjax(object, subject, verb, callbackMethod)](#sendajax)|communicates to the backend by ajax requests|
+|[sendAjax(object, subject, verb, callbackMethod)](#sendajax)|passes changes from local storrage to the backend by ajax requests|
 |[createTarget()](#createtarget)|loads target update window and prepares communication to backend|
 |[updateTarget(i)](#updatetarget)|refreshes target information, prepares communication and copies corresponding target in local storrage|
 |[deleteTarget(i)](#deletetarget)|deletes target object form local storrage and sends delete request to backend|
 |[createUser()](#createuser)|loads user update field and prepares communication to backend|
 |[updateUser(i)](#updateuser)|refreshes user information, prepares communication and copies corresponding user in local storrage|
 |[deleteUser(i)](#deleteuser)|deletes user object form local storrage and sends delete request to backend|
-|[sendTargetCRUD()](#sendtargetcrud)|sends target changes to the backend|
+|[sendTargetCRUD()](#sendtargetcrud)|passes target changes to the backend|
 |[createMap()](#createmap)|loads map update window and prepares communication to backend|
 |[updateMap(i)](#updatemap)|refreshes map information, prepares communication and copies corresponding user in local storrage|
 |[deleteMap(i)](#deleteMap)|deletes map object form local storrage and sends delete request to backend|
-|[sendMapCRUD()](#sendMapCRUD)|sends map changes to the backend|
-|[sendUserCRUD()](#sendusercrud)|sends user changes to the backend|
+|[sendMapCRUD()](#sendMapCRUD)|passes map changes to the backend|
+|[sendUserCRUD()](#sendusercrud)|passes user changes to the backend|
+|[clickedEntry(i, subject, entrytype)| saves changes of the editor-target-relations to the local storrage|
+|[sendEditorUpdate()](#sendeditorupdate)| passes changes of the editor-target-relation to the backend|
 
 # Methods
 ### sendAjax
