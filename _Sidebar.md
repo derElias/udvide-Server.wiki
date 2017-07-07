@@ -18,7 +18,7 @@ Würzburg-Schweinfurt
   * [Database Connection](https://github.com/derElias/udvide-Server/wiki/Database-Connection)
     * [Access_DB](https://github.com/derElias/udvide-Server/wiki/Class-Access_DB)
     * [dbaccessPDOUdv](https://github.com/derElias/udvide-Server/wiki/Class-dbaccessPDOUdv)
-    * [Target] (https://github.com/derElias/udvide-Server/wiki/Class-Target)
+    * [Target](https://github.com/derElias/udvide-Server/wiki/Class-Target)
   * Testcases
 * Database
   * [Datamodel](https://github.com/derElias/udvide-Server/wiki/Datamodel)
