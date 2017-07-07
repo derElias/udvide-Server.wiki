@@ -3,7 +3,7 @@ A target object is the internal representation of the target which is used to id
 
 |Private Fields|SQL Values|
 |---|---|
-|[deleted](#deleted)|defines whether the marker is scannable or not|
+|[deleted](#deleted)|flag - target will not show up if set|
 |[owner](#owner)|the user who is responsible for the object|
 |[content](#content)|the field for the AR-content|
 |[xPos](#xPos)|value of the abscissa|
@@ -14,7 +14,7 @@ A target object is the internal representation of the target which is used to id
 |[image](#image)|an image of the marker|
 |[name](#name)|the title of the object|
 ||**Vuforia Webservice**|
-|[active](#active)|defines is a correspondable request will be answered from vuforia|
+|[active](#active)|defines wheather the marker is scanable|
 ||**VWS generated**|
 |[vwgen_upload_date](#vwgenerated)|The "YYYY-MM-DD" formated Uploaddate|
 |[vwgen_tracking_rating](#vwgenerated)|0-5 5 best rating|
