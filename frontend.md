@@ -20,3 +20,5 @@ adds or removes the the classname "entryboxMarked" to the corresponding HTML ele
 adds or removes the the classname "entryboxMarked" to the corresponding HTML elements  
 ### unmarkEverything()  
 removes the the classname "entryboxMarked" from all HTML elements  
+
+[<div align="right">go on to: main](https://github.com/derElias/udvide-Server/wiki/main)
