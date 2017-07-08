@@ -58,6 +58,8 @@ Example:
 
 Do not change CHARSET or DB_NAME if you do not know what you are doing
 
+EDIT: AFTER THIS EXECUTE THE STATEMENT IN MySQLDDL.sql on your database
+
 11.2 DML
 
 You can fill the System with a sample DataSet by sending a GET request to localhost/setup.php
