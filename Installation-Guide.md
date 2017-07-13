@@ -94,22 +94,21 @@ To do this,
 
 ### windows-setup<br />
 
-1. Install xampp in standard version <br />
+1. Install xampp bundle with PHP 7.1.4 or above <br />
 
-2. install PHP 7.1 <br/>
-
-3. clone Udivde Server Repository <br />
+2. clone Udivde Server Repository to /xampp/htdocs or anywhere you like<br />
 `git clone https://github.com/derElias/udvide-Server.git` <br />
 
-4. use the xampp-control-pannel to edit the config of the Apache module</br>
-set `DocumentRoot ""` to the directory of the Udvide Server Repository</br>
-eg. `DocumentRoot "C:/Server "`</br>
-copy the following code into the config below the DocumentRoot and set it to your server directory:  
-`<Directory "C:/ Server">  `
-`Options Indexes FollowSymLinks Includes ExecCGI  `
-`AllowOverride All  `
-`Require all granted  `
-`</Directory>`
+3. edit the config of the Apache module (httpd.conf)</br>
+set the `DocumentRoot ""` to the directory of the Udvide Server Repository</br>
+eg. `DocumentRoot "C:/udvide-Server"`</br>
+copy the following code into the config below the DocumentRoot and set it to your server directory:
+
+    <Directory "what you put above - e.g. C:/udvideServer">
+    Options Indexes FollowSymLinks Includes ExecCGI
+    AllowOverride All
+    Require all granted
+    </Directory>
 
 5. Install composer <br />
 [follow the instructions on this page: getcomposer.org](https://getcomposer.org/doc/00-intro.md)
