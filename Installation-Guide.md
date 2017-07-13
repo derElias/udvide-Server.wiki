@@ -106,10 +106,15 @@ set `DocumentRoot ""` to the directory of the Udvide Server Repository</br>
 eg. `DocumentRoot "C:/Server "`</br>
 copy the following code into the config below the DocumentRoot and set it to your server directory:</br>
 <Directory "C:/ Server"></br>
+
 Options Indexes FollowSymLinks Includes ExecCGI</br>
+
 AllowOverride All</br>
+
 Require all granted</br>
+
 </Directory></br>
+
 </br>
 
 5. Install composer <br />
