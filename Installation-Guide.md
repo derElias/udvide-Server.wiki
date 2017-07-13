@@ -121,4 +121,4 @@ Go to the projects root folder and execute<br />
 or respectively<br />
 `php composer.phar install`<br />
 
-7. follow the instalationguide for Linux at step 11.
+7. follow the ubuntu-setup-guide at step 11.
