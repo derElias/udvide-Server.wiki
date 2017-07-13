@@ -105,11 +105,11 @@ To do this,
 set `DocumentRoot ""` to the directory of the Udvide Server Repository</br>
 eg. `DocumentRoot "C:/Server "`</br>
 copy the following code into the config below the DocumentRoot and set it to your server directory:  
-<Directory "C:/ Server">  
+> <Directory "C:/ Server">  
 Options Indexes FollowSymLinks Includes ExecCGI  
 AllowOverride All  
 Require all granted  
-</Directory>  
+</Directory>  > 
 
 5. Install composer <br />
 [follow the instructions on this page: getcomposer.org](https://getcomposer.org/doc/00-intro.md)
