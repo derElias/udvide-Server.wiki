@@ -94,7 +94,7 @@ To do this,
 
 ### windows-setup<br />
 
-1. Install xampp Webserver in standard version <br />
+1. Install xampp in standard version <br />
 
 2. install PHP 7.1 <br/>
 
