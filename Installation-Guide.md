@@ -91,12 +91,16 @@ To do this,
   - click the little save icon
 
 15. refresh the site and login with your new credentials.  
-<br />
+
 ### windows-setup<br />
+
 1. Install xampp Webserver in standard version <br />
+
 2. install PHP 7.1 <br/>
+
 3. clone Udivde Server Repository <br />
 `git clone https://github.com/derElias/udvide-Server.git` <br />
+
 4. use the xampp-control-pannel to edit the config of the Apache module</br>
 set `DocumentRoot ""` to the directory of the Udvide Server Repository</br>
 eg. `DocumentRoot "C:/Server "`</br>
@@ -107,6 +111,7 @@ AllowOverride All</br>
 Require all granted</br>
 </Directory></br>
 </br>
+
 5. Install composer <br />
 [follow the instructions on this page: getcomposer.org](https://getcomposer.org/doc/00-intro.md)
 udvide will work with either a local or a global install</br>
