@@ -94,9 +94,11 @@ To do this,
 
 ### windows-setup<br />
 
-1. Install xampp bundle with PHP 7.1.4 or above <br />
+1. If you are testing or developing Install xampp bundle with PHP 7.1.4 or above <br />
+For live purposes setup a Apache2 Server with PHP 7.1.4 or above and install a MySQL Database or equivalent. Also make sure to have a suitable way to maintain the database as you're required to execute one sql script directly on the database;  
 
-2. clone Udivde Server Repository to /xampp/htdocs or anywhere you like<br />
+
+2. clone Udivde Server Repository somewhere on the machine<br />
 `git clone https://github.com/derElias/udvide-Server.git` <br />
 
 3. edit the config of the Apache module (httpd.conf)</br>
