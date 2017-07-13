@@ -104,18 +104,12 @@ To do this,
 4. use the xampp-control-pannel to edit the config of the Apache module</br>
 set `DocumentRoot ""` to the directory of the Udvide Server Repository</br>
 eg. `DocumentRoot "C:/Server "`</br>
-copy the following code into the config below the DocumentRoot and set it to your server directory:</br>
-<Directory "C:/ Server"></br>
-
-Options Indexes FollowSymLinks Includes ExecCGI</br>
-
-AllowOverride All</br>
-
-Require all granted</br>
-
-</Directory></br>
-
-</br>
+copy the following code into the config below the DocumentRoot and set it to your server directory:  
+<Directory "C:/ Server">  
+Options Indexes FollowSymLinks Includes ExecCGI  
+AllowOverride All  
+Require all granted  
+</Directory>  
 
 5. Install composer <br />
 [follow the instructions on this page: getcomposer.org](https://getcomposer.org/doc/00-intro.md)
