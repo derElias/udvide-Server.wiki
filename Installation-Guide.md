@@ -2,6 +2,7 @@
 
 Please note, that the only recommended operation system is [Ubuntu Server Edition 16.04.](http://releases.ubuntu.com/16.04/). Due to it's design as a webapplication Udvide Webserver should run on other [LAMP](https://github.com/derElias/udvide-Server/wiki/Serverstructure)-Systems, too. The installation process might be different. 
 
+### ubuntu-setup<br />
 1. Install Apache2 Webserver in standard version <br />
 `sudo apt-get -y install apache2`
 
@@ -89,4 +90,31 @@ To do this,
   - type in a new password in the "password" field
   - click the little save icon
 
-15. refresh the site and login with your new credentials.
+15. refresh the site and login with your new credentials.  
+<br />
+### windows-setup<br />
+1. Install xampp Webserver in standard version <br />
+2. install PHP 7.1 <br/>
+3. clone Udivde Server Repository <br />
+`git clone https://github.com/derElias/udvide-Server.git` <br />
+4. use the xampp-control-pannel to edit the config of the Apache module</br>
+set `DocumentRoot ""` to the directory of the Udvide Server Repository</br>
+eg. `DocumentRoot "C:/Server "`</br>
+copy the following code into the config below the DocumentRoot and set it to your server directory:</br>
+<Directory "C:/ Server"></br>
+Options Indexes FollowSymLinks Includes ExecCGI</br>
+AllowOverride All</br>
+Require all granted</br>
+</Directory></br>
+</br>
+5. Install composer <br />
+[follow the instructions on this page: getcomposer.org](https://getcomposer.org/doc/00-intro.md)
+udvide will work with either a local or a global install</br>
+
+6. Use Composer to install all dependencies <br />
+Go to the projects root folder and execute<br />
+`composer install`<br />
+or respectively<br />
+`php composer.phar install`<br />
+
+7. follow the instalationguide for Linux at step 11.
