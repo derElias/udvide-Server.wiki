@@ -44,6 +44,24 @@ or respectively
 `php composer.phar install`
 
 11. Database setup:
+11.0
+You have to get or create two files:
+A `localsettings.php` a php file that defines two constants like this:
+
+    <?php
+    define('HTTP_REQUEST2_PATH','HTTP/Request2.php');
+    define('THIS_IS_PRODUCTIOOOON',false);
+
+B `keys.json` a json file holding the secret keys for your system and vuforia access similar to:
+
+    {
+      "secret": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "access": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "pepper": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    }
+
+You can get the secret and the access key from your vuforia account  
+The pepper will be used to pepper the users passwords. you should generate one yourself.
 
 11.1 DDL
 
