@@ -46,6 +46,7 @@ or respectively
 11. Database setup:
 11.0
 You have to get or create two files:
+
 A `localsettings.php` a php file that defines two constants like this:
 
     <?php
