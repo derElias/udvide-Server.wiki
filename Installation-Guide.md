@@ -44,14 +44,15 @@ or respectively
 `php composer.phar install`
 
 11. Database setup:
+
 11.0
 You have to get or create two files:
 
 A `localsettings.php` a php file that defines two constants like this:
 
     <?php
-    define('HTTP_REQUEST2_PATH','HTTP/Request2.php');
-    define('THIS_IS_PRODUCTIOOOON',false);
+    define('HTTP_REQUEST2_PATH','HTTP/Request2.php'); // maybe not required due to composer usage
+    define('THIS_IS_PRODUCTIOOOON',true);
 
 B `keys.json` a json file holding the secret keys for your system and vuforia access similar to:
 
